@@ -1,0 +1,252 @@
+{
+ "5ecb2454353a885e8a0042c018780112ff43f6be2015e4812f8329c99da17d62": {
+  "id": "L01",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": \"yearly\"\n    },\n    \"age\": 30,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 2.7202131748199463
+ },
+ "b4a4b2d4e7f90fa4fcbddcc7355e24cc559daaa033eaa5184b069a34867ba8bd": {
+  "id": "L02",
+  "reply": "{\n  \"values\": {\n    \"age\": 45,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1800000,\n      \"period\": \"yearly\"\n    },\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.3604018688201904
+ },
+ "a1543b1d502ae33b859cb0c443d8e4aa7b81fef5f29a36ac8c841d4ec143dfa1": {
+  "id": "L03",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"resident\": true,\n    \"age\": 28,\n    \"gross_salary\": {\n      \"amount\": 775000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.689476728439331
+ },
+ "31dde24b88504348a4ead5f125fc3a825772684376e3ba73ec367fbb4a1d4214": {
+  "id": "L04",
+  "reply": "{\n  \"values\": {\n    \"age\": 62,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 900000,\n      \"period\": \"yearly\"\n    },\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 0.9255166053771973
+ },
+ "c30af5c44a10e7e4f5a4791ed6e80ce09ad9a47e9bf3a53954ebb90f519a5f15": {
+  "id": "L05",
+  "reply": "{\n  \"values\": {\n    \"resident\": true,\n    \"age\": 35,\n    \"financial_year\": \"2024-25\",\n    \"gross_salary\": {\n      \"amount\": 1500000,\n      \"period\": null\n    },\n    \"sec_80c\": {\n      \"amount\": 150000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.988771915435791
+ },
+ "90d07885e577c17295184f2a1494d175ff2bd28a218d9b2552ae085a6c47907c": {
+  "id": "L06",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 40,\n    \"resident\": false,\n    \"gross_salary\": {\n      \"amount\": 600000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.4247825145721436
+ },
+ "f1f51e171aebce2d63d7335c5dc07034c59423e86dd2f54493dfba4e4c3d53ea": {
+  "id": "L07",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 33,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1600000,\n      \"period\": null\n    },\n    \"nps_80ccd_1b\": {\n      \"amount\": 50000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.5137557983398438
+ },
+ "1bcf972c4dad55d6aa54bd380026bbc1e51b5143c04e73619e01b7e92638e90c": {
+  "id": "L08",
+  "reply": "{\n  \"values\": {\n    \"resident\": true,\n    \"age\": 29,\n    \"financial_year\": \"2024-25\",\n    \"gross_salary\": {\n      \"amount\": 1400000,\n      \"period\": null\n    },\n    \"health_self\": {\n      \"amount\": 22000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.8113200664520264
+ },
+ "5bc041bb702d4efd404a7749eddf653726f184515ba79dfab80d7ddf53c85e22": {
+  "id": "L09",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 41,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 2000000,\n      \"period\": \"yearly\"\n    },\n    \"home_loan_interest\": {\n      \"amount\": 240000,\n      \"period\": \"yearly\"\n    },\n    \"home_loan_2lakh\": true\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.2196381092071533
+ },
+ "e339939164298cb3095075e7ce454d6607ee2f3ceff02be8af78f499104d9dbe": {
+  "id": "L10",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 38,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1800000,\n      \"period\": null\n    },\n    \"basic_da\": {\n      \"amount\": 900000,\n      \"period\": null\n    },\n    \"hra_received\": {\n      \"amount\": 360000,\n      \"period\": null\n    },\n    \"rent_paid\": {\n      \"amount\": 30000,\n      \"period\": \"monthly\"\n    },\n    \"city\": \"Mumbai\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.3602478504180908
+ },
+ "7e21b6d220721845c007c001181cf76071edec8d8f1133c1abc1fe1a62ca5b4d": {
+  "id": "L11",
+  "reply": "{\n  \"values\": {\n    \"age\": 81,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\",\n    \"gross_salary\": {\n      \"amount\": 1100000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.0507986545562744
+ },
+ "fc6271ac307945dcc9095bfd62ef45a0ab26dd4599da05f86a4bfd153fa6a324": {
+  "id": "L12",
+  "reply": "{\n  \"values\": {\n    \"resident\": true,\n    \"age\": 50,\n    \"financial_year\": \"2024-25\",\n    \"gross_salary\": {\n      \"amount\": 5500000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.0489366054534912
+ },
+ "e2a367a9d03b2118dd93e2fb9453b109000b7b069f5a5bc2c6e29bc68dd7915e": {
+  "id": "L13",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 1000000,\n      \"period\": \"yearly\"\n    },\n    \"age\": 27,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 2.147905111312866
+ },
+ "958403fd840afd3fbad6d253d77eea59cbb2f9a46c02f61f2c8c4756e6221a70": {
+  "id": "L14",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 31,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1800000,\n      \"period\": \"yearly\"\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 2.3619885444641113
+ },
+ "3627d9c15fa1a07ce000310a195605260e7d996357cfa8fdf4e7c12e97891708": {
+  "id": "L15",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 29,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 100000,\n      \"period\": \"monthly\"\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.3348801136016846
+ },
+ "23936046f839382e0c6ef3c26f90bb79df8f46c2b51160b503c695f80794486d": {
+  "id": "L16",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 36,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1300000,\n      \"period\": null\n    },\n    \"sec_80c\": {\n      \"amount\": 100000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 2.3014955520629883
+ },
+ "8c14a441ee0f0553d11f457eeaf9aeec6dac3e48b49385cdda7b0cf4b4b3ac2c": {
+  "id": "L17",
+  "reply": "{\n  \"values\": {\n    \"age\": 65,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\",\n    \"gross_salary\": {\n      \"amount\": 800000,\n      \"period\": \"yearly\"\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.2313117980957031
+ },
+ "fbcb230229bdd8edd1e9009e4a1ed544607f133797dcc562a4c4188c4e93dc7b": {
+  "id": "L18",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 2500000,\n      \"period\": \"yearly\"\n    },\n    \"age\": 42,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\",\n    \"nps_80ccd_1b\": {\n      \"amount\": 40000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.0506138801574707
+ },
+ "25ef4a9d4fc902a7b1b56f184b56a41647170fe868bfa181a5aa2cb5f65de7f1": {
+  "id": "L19",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 34,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1500000,\n      \"period\": null\n    },\n    \"health_parents\": {\n      \"amount\": 45000,\n      \"period\": null\n    },\n    \"parents_senior\": true\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.1247546672821045
+ },
+ "69760eadc265929c18e3995cc5a9b488e61c0434478ab9d2a63034e5828083e5": {
+  "id": "L20",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1400000,\n      \"period\": \"yearly\"\n    },\n    \"basic_da\": {\n      \"amount\": 700000,\n      \"period\": \"yearly\"\n    },\n    \"hra_received\": {\n      \"amount\": 280000,\n      \"period\": \"yearly\"\n    },\n    \"rent_paid\": {\n      \"amount\": 25000,\n      \"period\": \"monthly\"\n    },\n    \"city\": \"Delhi\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.4576849937438965
+ },
+ "5f9d16a1bee4afbfbc9c2ed1c305a5823ba5dc6e85657776a1bbd549daeb22e6": {
+  "id": "L21",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 26,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 900000,\n      \"period\": null\n    },\n    \"basic_da\": {\n      \"amount\": 400000,\n      \"period\": null\n    },\n    \"hra_received\": {\n      \"amount\": 160000,\n      \"period\": null\n    },\n    \"rent_paid\": {\n      \"amount\": 15000,\n      \"period\": \"monthly\"\n    },\n    \"city\": \"Pune\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.4376418590545654
+ },
+ "8db8f0c92174f18d99ec1db341d9bb2ee899c06d748f6d4fcbb01a65637f3c39": {
+  "id": "L22",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 39,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": null\n    },\n    \"home_loan_interest\": {\n      \"amount\": 120000,\n      \"period\": null\n    },\n    \"home_loan_2lakh\": true\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 2.060373067855835
+ },
+ "584a71c7b85c4fb6344552ebd15d4bb2f53094c547b00d939911a88dfae413cf": {
+  "id": "L23",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 100000,\n      \"period\": null\n    },\n    \"age\": 30,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.468843698501587
+ },
+ "b511aa7a9e7ec34e5352ecb197e6b2c41ab27a78033e7940a11f85f53b58fba1": {
+  "id": "L24",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.5683913230895996
+ },
+ "31e56f82dbdf67f97d158cc964a7a26e35bb2461b4a9edcd5f518f313025906e": {
+  "id": "L25",
+  "reply": "{\n  \"values\": {\n    \"age\": 30,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.2843081951141357
+ },
+ "6e9687e4974e436b9e5cde287b5742f9f89fae1a933ae4d12299ad9d87c6ab11": {
+  "id": "L26",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1500000,\n      \"period\": \"yearly\"\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 0.9909639358520508
+ },
+ "98d800a1fd94de00c940d7529bfae4540282109326e936528cd4c66258e87c63": {
+  "id": "L27",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 1500000,\n      \"period\": null\n    },\n    \"age\": 30,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 0.9773359298706055
+ },
+ "67c53ddfbaf3126d41b55258d6385f02700d26653345fc9de3452953e5ed7c3d": {
+  "id": "L28",
+  "reply": "{\n  \"values\": {\n    \"gross_salary\": {\n      \"amount\": 1500000,\n      \"period\": null\n    },\n    \"age\": 30,\n    \"resident\": true\n  },\n  \"unclear\": [],\n  \"others_confirmed\": true\n}",
+  "seconds": 1.0003972053527832
+ },
+ "7054489acb26aeb2513c99003a19ac1a6a0e8ce087a1efaf3ca0e3bfa1119ea9": {
+  "id": "L29",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"resident\": true,\n    \"age\": 30,\n    \"gross_salary\": {\n      \"amount\": 1500000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [\n    \"rent_paid\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 3.3533244132995605
+ },
+ "d921d05e745963d02c4e37db458549b4e077b3c13627392bbc545d4bfc2bf38a": {
+  "id": "L30",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 32,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": \"yearly\"\n    },\n    \"rent_paid\": {\n      \"amount\": 20000,\n      \"period\": \"monthly\"\n    }\n  },\n  \"unclear\": [\n    \"hra_received\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.164684772491455
+ },
+ "f1fa62942a143c7a58fe2133dae8dc7e3b7324bd011ff7d49745c25e440bff3b": {
+  "id": "L31",
+  "reply": "{\"values\": {\"financial_year\": \"2024-25\", \"age\": 40, \"resident\": true, \"gross_salary\": {\"amount\": 2000000, \"period\": \"yearly\"}}, \"unclear\": [\"home_loan_interest\"], \"others_confirmed\": false}",
+  "seconds": 1.0119166374206543
+ },
+ "b896e048e658217d2d4ba563622bf2dacc7f58f51e7a0d1b0555601298ced1e9": {
+  "id": "L32",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 35,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1800000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [\n    \"sec_80c\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.3056902885437012
+ },
+ "fd435c9be8b832e9ebc5d572ce212bf42046f5588498678d48c2be8cf90bd841": {
+  "id": "L33",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 33,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1400000,\n      \"period\": \"yearly\"\n    }\n  },\n  \"unclear\": [\n    \"health_self\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 2.9571218490600586
+ },
+ "5e9486e1a9aba23b0982bb2e71088a8b88c85970886f3462a218ab78597903c7": {
+  "id": "L34",
+  "reply": "{\n  \"values\": {\n    \"age\": 27,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [\n    \"gross_salary\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 0.9586153030395508
+ },
+ "bfe213efe703d54587f437499a18f49eec1bb00b431b86883a6aac09e604c30a": {
+  "id": "L35",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true\n  },\n  \"unclear\": [\n    \"gross_salary\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 3.17484712600708
+ },
+ "3455908cb21c48380cf4930119582506ecfa6d2c3e68034dbfb1e2c1230c9adc": {
+  "id": "L36",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1000000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [\n    \"age\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.3654181957244873
+ },
+ "66ae34940d770a7d238b51993c2801db0d52c5b7d2bc4ec3c2c64e57320ad1ac": {
+  "id": "L37",
+  "reply": "{\n  \"values\": {\n    \"age\": 30,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [\n    \"gross_salary\",\n    \"basic_da\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 3.0881175994873047
+ },
+ "256f22595415730c19add5bcf10ffd76b61cbb3ba43b87bd1ea5b69d1452e0a8": {
+  "id": "L38",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": \"yearly\"\n    },\n    \"rent_paid\": {\n      \"amount\": 20000,\n      \"period\": \"monthly\"\n    }\n  },\n  \"unclear\": [\n    \"hra_received\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.3627874851226807
+ },
+ "a52286b772ac6f29c4ddd390d7eff7128addc1d06cc3868bba9137cc964acb43": {
+  "id": "L39",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"gross_salary\": {\n      \"amount\": 3000000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [\n    \"resident\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.380910873413086
+ },
+ "64da1b1b3d5d8328cb669813c7890edbfe8a2e376978af2ce736499c7213bfc1": {
+  "id": "L40",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1000000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.2870607376098633
+ },
+ "5fc6f508d16f6fbec605013f21875aa818221c4a8680d25df6b1748f5533c465": {
+  "id": "L41",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [\n    \"sec_80c\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 3.45463228225708
+ },
+ "f0988a8860cf70ef0e10c6bae7249c8a5a9f7c781c4a645f24f428b84b8b9040": {
+  "id": "L42",
+  "reply": "{\"values\": {\"financial_year\": \"2024-25\", \"age\": 30, \"resident\": true, \"gross_salary\": {\"amount\": 1500000, \"period\": null}, \"health_parents\": {\"amount\": 50000, \"period\": null}}, \"unclear\": [\"parents_senior\"], \"others_confirmed\": false}",
+  "seconds": 2.889122247695923
+ },
+ "d0d48d31df2ca52fd67fc749af1ded99c4304316444d2e6ba6776ad67cf8ff56": {
+  "id": "L43",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 35,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1800000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [\n    \"home_loan_interest\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.0788662433624268
+ },
+ "e11ec0904b803cb96db07bce708c6a8e605f00ea1cd6a2876378020c7645e094": {
+  "id": "L44",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true\n  },\n  \"unclear\": [\n    \"gross_salary\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.3306043148040771
+ },
+ "f6bb9b2d6facbf846ff78ca037be06aa44ccdfa4613e079d64aaef51352ffa19": {
+  "id": "L45",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1000000,\n      \"period\": null\n    },\n    \"basic_da\": {\n      \"amount\": 500000,\n      \"period\": null\n    },\n    \"hra_received\": {\n      \"amount\": 200000,\n      \"period\": null\n    },\n    \"rent_paid\": {\n      \"amount\": 300000,\n      \"period\": \"yearly\"\n    },\n    \"city\": \"Delhi\"\n  },\n  \"unclear\": [\n    \"rent_paid\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.2559444904327393
+ },
+ "456f978de306c9d589529a9aec1502795603ee4f2c81ac970cdde6308ab324e7": {
+  "id": "L46",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": null\n    },\n    \"health_self\": {\n      \"amount\": 20000,\n      \"period\": null\n    },\n    \"preventive_self\": {\n      \"amount\": 30000,\n      \"period\": null\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.5593931674957275
+ },
+ "97ef7e01f80135a9c804ecc4912797cf5f4af9040e3fb3bba43789ee7304f6a8": {
+  "id": "L47",
+  "reply": "{\n  \"values\": {\n    \"age\": 30,\n    \"resident\": true,\n    \"financial_year\": \"2024-25\"\n  },\n  \"unclear\": [\n    \"gross_salary\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 0.9228641986846924
+ },
+ "165ca652b5e6fd60afc00b1f28501208cdee254ac520483c52f3590786af4885": {
+  "id": "L48",
+  "reply": "{\n  \"values\": {\n    \"financial_year\": \"2024-25\",\n    \"age\": 30,\n    \"resident\": true\n  },\n  \"unclear\": [\n    \"hra_received\",\n    \"gross_salary\"\n  ],\n  \"others_confirmed\": false\n}",
+  "seconds": 1.7042567729949951
+ },
+ "a56c8471f1cc5e42a34be73d2a7cfcd778f8aca1fc528fda73f10251ac7b95e5": {
+  "id": "L49",
+  "reply": "{\n  \"values\": {\n    \"age\": 30,\n    \"resident\": true,\n    \"gross_salary\": {\n      \"amount\": 1200000,\n      \"period\": \"yearly\"\n    }\n  },\n  \"unclear\": [],\n  \"others_confirmed\": false\n}",
+  "seconds": 3.050305128097534
+ },
+ "86110330c5b68c0a7ed22dd579320ee0d73f083c0c9fdbf590a17c02ddd86a0b": {
+  "id": "L50",
+  "reply": "{\"values\": {}, \"unclear\": [], \"others_confirmed\": false}",
+  "seconds": 0.6393322944641113
+ }
+}
