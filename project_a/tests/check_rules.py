@@ -11,6 +11,9 @@ CASES = [
     ("CAPS", dict(gross_salary=1200000, sec_80c=200000, nps_80ccd_1b=60000, health_self=30000,
                   health_parents=60000, parents_senior=True, home_loan_interest=250000), 71500, 49400),
     ("PREVENTIVE", dict(gross_salary=1200000, health_self=22000, preventive_self=8000), 71500, 157870),
+    ("SUR_RELIEF", dict(gross_salary=5085000), 1248000, 1401400),
+    ("SUR_10", dict(gross_salary=6075000), 1704560, 1853280),
+    ("SUR_TOP", dict(gross_salary=60075000), 22997000, 25389940),
 ]
 
 for name, fields, new, old in CASES:

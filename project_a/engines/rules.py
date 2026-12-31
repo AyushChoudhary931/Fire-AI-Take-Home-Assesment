@@ -1,6 +1,6 @@
 """Engine A: haath se likhe rules. Numbers config/rules.yaml se aate hain.
 
-Abhi: deductions, HRA, slab tax, 87A, cess. Surcharge agle step mein.
+Abhi: deductions, HRA, slab tax, 87A, cess. Surcharge aur uska marginal relief bhi.
 """
 
 from decimal import ROUND_HALF_UP, Decimal
@@ -97,30 +97,45 @@ def deductions(data, regime, rule):
     return items
 
 
+def surcharge_after_relief(tax, income, slabs, bands):
+    """Threshold paar karne pe extra tax, extra income se zyada nahi ho sakta."""
+    threshold, old_rate, rate = None, 0, 0
+    for start, band_rate in bands:
+        if income > start:
+            threshold, old_rate, rate = start, rate, band_rate
+    if threshold is None:
+        return Decimal("0")
+
+    normal = tax + tax * rate / 100
+    at_threshold = slab_tax(Decimal(threshold), slabs) * (100 + old_rate) / 100
+    most_allowed = at_threshold + (income - threshold)
+    return min(normal, most_allowed) - tax
+
+
 def calculate_regime(data, regime, rule):
     items = deductions(data, regime, rule)
     total_deduction = sum(amount for _, amount, _ in items)
     income = round_10(max(data.gross_salary - total_deduction, Decimal("0")))
 
-    # Surcharge abhi nahi bana, toh galat answer dene se behtar error
-    if income > rule["surcharge"][regime][0][0]:
-        raise NotImplementedError("surcharge abhi nahi bana")
-
-    tax = slab_tax(income, pick_slabs(data, regime, rule))
+    slabs = pick_slabs(data, regime, rule)
+    tax = slab_tax(income, slabs)
     rebate = rebate_87a(tax, income, data.resident, rule["rebate"][regime])
-    cess = (tax - rebate) * rule["cess"] / 100
-    total = round_10(tax - rebate + cess)
+    surcharge = surcharge_after_relief(tax, income, slabs, rule["surcharge"][regime])
+    before_cess = tax - rebate + surcharge
+    cess = before_cess * rule["cess"] / 100
+    total = round_10(before_cess + cess)
 
     slab_clause = "115BAC(1A)" if regime == "new" else "First Schedule, Part I"
     trace = [
         *[Step(rule=name, amount=amount, clause=clause) for name, amount, clause in items if amount],
         Step(rule="slab tax", amount=tax, clause=slab_clause),
         Step(rule="rebate", amount=rebate, clause="87A"),
+        Step(rule="surcharge", amount=surcharge, clause="Finance Act, First Schedule"),
         Step(rule="cess", amount=cess, clause="Finance Act, cess"),
-        Step(rule="rounding", amount=total - (tax - rebate + cess), clause="288B"),
+        Step(rule="rounding", amount=total - (before_cess + cess), clause="288B"),
     ]
     return RegimeResult(taxable_income=income, slab_tax=tax, rebate=rebate,
-                        surcharge=0, cess=cess, total_tax=total, trace=trace)
+                        surcharge=surcharge, cess=cess, total_tax=total, trace=trace)
 
 
 def calculate(data: TaxInput) -> TaxOutput:
