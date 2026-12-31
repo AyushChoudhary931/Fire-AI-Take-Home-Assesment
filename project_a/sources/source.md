@@ -20,11 +20,11 @@ Use section and schedule references rather than PDF page numbers: the 2025 PDF h
 | New regime slabs | 115BAC(1A) | FA24 section 37; FA25 section 25 |
 | Rebate | 87A | FA25 section 20 for FY 2025–26; prior version for FY 2024–25 |
 | Standard deduction | 16(ia) | Income-tax Act; check applicable version |
-| HRA | 10(13A), Rule 2A | Income-tax Act and Rules; check applicable version |
-| 80C and combined cap | 80C, 80CCE | Income-tax Act; check applicable version |
-| Additional NPS | 80CCD(1B) | Income-tax Act; check applicable version |
-| Health insurance | 80D | Income-tax Act; check applicable version |
-| Self-occupied home loan interest | 24(b), 71(3A), 115BAC | Income-tax Act; check applicable version |
+| HRA | 10(13A), Rule 2A | PENDING: not verified from an official page |
+| 80C and combined cap | 80C, 80CCE | 1,50,000 cap matched 2026-12-31 (page labelled 2018, check later amendments): https://www.incometaxindia.gov.in/w/section-80cce-21 |
+| Additional NPS | 80CCD(1B) | 50,000 matched 2026-12-31: https://www.incometaxindia.gov.in/w/individual-and-huf-benefits-allowable |
+| Health insurance | 80D | 25,000 and preventive 5,000 matched 2026-12-31: https://wm.incometaxindia.gov.in/w/section-80d-59 ; senior 50,000: https://www.incometaxindia.gov.in/w/individual-and-huf-benefits-allowable (check year) |
+| Self-occupied home loan interest | 24(b), 71(3A), 115BAC | PENDING: not verified from an official page |
 | Rounding | 288A, 288B | Income-tax Act; check applicable version |
 
 ## 4. New regime slabs — FY 2024–25
@@ -33,9 +33,9 @@ Source: FA24 section 37, substituted 115BAC(1A)(ii).
 | Taxable income band | Marginal rate |
 |---|---:|
 | Up to 300,000 | 0% |
-| 300,000–600,000 | 5% |
-| 600,000–900,000 | 10% |
-| 900,000–1,200,000 | 15% |
+| 300,000–700,000 | 5% |
+| 700,000–1,000,000 | 10% |
+| 1,000,000–1,200,000 | 15% |
 | 1,200,000–1,500,000 | 20% |
 | Above 1,500,000 | 30% |
 
@@ -73,7 +73,7 @@ Section 87A applies to resident individuals. Rebate reduces tax, not taxable inc
 | FY 2025–26 | Old | 500,000 | 12,500 |
 | FY 2025–26 | New | 1,200,000 | 60,000 |
 
-Rebate cannot exceed eligible tax. FY 2024–25 new-regime slab tax at 700,000 is 25,000, fully covered by the 25,000 rebate. New-regime marginal relief applies just above the rebate threshold; implement the applicable 87A proviso, not an unconditional rebate. FA25 section 20 also limits rebate to tax at 115BAC(1A) rates. Special-rate income is outside project scope.
+Rebate cannot exceed eligible tax. FY 2024–25 new-regime slab tax at 700,000 is 20,000, fully covered by the rebate (statutory maximum 25,000). New-regime marginal relief applies just above the rebate threshold; implement the applicable 87A proviso, not an unconditional rebate. FA25 section 20 also limits rebate to tax at 115BAC(1A) rates. Special-rate income is outside project scope.
 
 ## 8. Surcharge and cess
 Source: applicable First Schedule, Part I, and cess provisions in each Act. For salary-only individuals:
@@ -103,7 +103,7 @@ These are working implementation notes; the two Finance Acts alone are not a con
 
 - Income-tax Act and Rules: https://www.incometax.gov.in/ (consult historical versions of sections and Rule 2A).
 - Official deductions guide: https://www.incometax.gov.in/iec/foportal/help/all-topics/tax-payer/individual/deductions-on-which-i-get-tax-benefit
-- Official tax calculator: https://incometaxindia.gov.in/Pages/tools/income-tax-calculator.aspx
+- Official tax calculator: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-calculator-um (select Income Tax Act, 1961)
 
 ## 11. Verification checklist
 
