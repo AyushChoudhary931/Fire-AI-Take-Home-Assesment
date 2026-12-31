@@ -1,6 +1,6 @@
 """Engine A: haath se likhe rules. Numbers config/rules.yaml se aate hain.
 
-Abhi: standard deduction, slab tax, 87A, cess. Baaki agle step mein.
+Abhi: deductions, HRA, slab tax, 87A, cess. Surcharge agle step mein.
 """
 
 from decimal import ROUND_HALF_UP, Decimal
@@ -52,9 +52,55 @@ def rebate_87a(tax, income, resident, limits):
     return Decimal("0")
 
 
+def hra_exemption(data, rule):
+    """Teen mein se sabse chhota (10(13A), Rule 2A)."""
+    if not data.hra_received or not data.rent_paid:
+        return Decimal("0")
+    if not data.basic_da or not data.city:
+        raise ValueError("HRA ke liye basic_da aur city chahiye")
+    hra = rule["hra"]
+    metro = data.city.strip().lower() in hra["metro_cities"]
+    percent = hra["metro_percent"] if metro else hra["other_percent"]
+    rent_extra = data.rent_paid - data.basic_da * hra["rent_minus_percent"] / 100
+    return min(data.hra_received, max(rent_extra, Decimal("0")), data.basic_da * percent / 100)
+
+
+def health_deduction(data, rule):
+    """80D: self aur parents ki alag limit, preventive check-up total 5,000."""
+    limits = rule["health"]
+    preventive_left = Decimal(limits["preventive_total"])
+    total = Decimal("0")
+    groups = [(data.health_self, data.preventive_self, data.self_senior),
+              (data.health_parents, data.preventive_parents, data.parents_senior)]
+    for paid, preventive, senior in groups:
+        limit = limits["senior"] if senior else limits["normal"]
+        premium = min(paid - preventive, limit)
+        used = min(preventive, preventive_left, limit - premium)
+        preventive_left -= used
+        total += premium + used
+    return total
+
+
+def deductions(data, regime, rule):
+    """(naam, amount, clause) ki list. Standard deduction ke alawa sab sirf old regime mein."""
+    items = [("standard deduction",
+              min(data.gross_salary, Decimal(rule["standard_deduction"][regime])), "16(ia)")]
+    if regime == "old":
+        loan_limit = rule["home_loan"]["higher" if data.home_loan_2lakh else "lower"]
+        items += [
+            ("HRA exemption", hra_exemption(data, rule), "10(13A), Rule 2A"),
+            ("80C", min(data.sec_80c, rule["limit_80c"]), "80C, 80CCE"),
+            ("NPS", min(data.nps_80ccd_1b, rule["limit_80ccd_1b"]), "80CCD(1B)"),
+            ("health insurance", health_deduction(data, rule), "80D"),
+            ("home loan interest", min(data.home_loan_interest, loan_limit), "24(b)"),
+        ]
+    return items
+
+
 def calculate_regime(data, regime, rule):
-    deduction = min(data.gross_salary, Decimal(rule["standard_deduction"][regime]))
-    income = round_10(data.gross_salary - deduction)
+    items = deductions(data, regime, rule)
+    total_deduction = sum(amount for _, amount, _ in items)
+    income = round_10(max(data.gross_salary - total_deduction, Decimal("0")))
 
     # Surcharge abhi nahi bana, toh galat answer dene se behtar error
     if income > rule["surcharge"][regime][0][0]:
@@ -67,7 +113,7 @@ def calculate_regime(data, regime, rule):
 
     slab_clause = "115BAC(1A)" if regime == "new" else "First Schedule, Part I"
     trace = [
-        Step(rule="standard deduction", amount=deduction, clause="16(ia)"),
+        *[Step(rule=name, amount=amount, clause=clause) for name, amount, clause in items if amount],
         Step(rule="slab tax", amount=tax, clause=slab_clause),
         Step(rule="rebate", amount=rebate, clause="87A"),
         Step(rule="cess", amount=cess, clause="Finance Act, cess"),
@@ -80,11 +126,6 @@ def calculate_regime(data, regime, rule):
 def calculate(data: TaxInput) -> TaxOutput:
     if data.financial_year not in RULES:
         raise NotImplementedError(f"{data.financial_year} ke rules abhi nahi hain")
-
-    claims = [data.hra_received, data.sec_80c, data.nps_80ccd_1b, data.health_self,
-              data.health_parents, data.home_loan_interest]
-    if any(claims):
-        raise NotImplementedError("HRA aur deductions abhi nahi bane")
 
     rule = RULES[data.financial_year]
     return TaxOutput(old=calculate_regime(data, "old", rule),
