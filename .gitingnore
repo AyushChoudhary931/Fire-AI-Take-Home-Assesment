@@ -1,0 +1,5 @@
+# secrets aur local files kabhi commit nahi karne
+.env
+.venv/
+__pycache__/
+.pytest_cache/
