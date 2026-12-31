@@ -1,0 +1,483 @@
+[
+  {
+    "style": "english",
+    "text": "My salary is 12 lakh a year, I am 30, resident, FY 2024-25. No deductions.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "resident": true,
+      "gross_salary": 1200000
+    },
+    "id": "L01"
+  },
+  {
+    "style": "english",
+    "text": "Age 45, resident Indian. Annual salary Rs 18,00,000 for FY 2024-25. I claim nothing.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 45,
+      "resident": true,
+      "gross_salary": 1800000
+    },
+    "id": "L02"
+  },
+  {
+    "style": "english",
+    "text": "FY2024-25, resident, 28 years old, CTC is not relevant, my gross salary is 7,75,000, no investments.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 28,
+      "resident": true,
+      "gross_salary": 775000
+    },
+    "id": "L03"
+  },
+  {
+    "style": "english",
+    "text": "I'm 62, resident, pension salary 9 lakh in 2024-25, no deductions.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 62,
+      "resident": true,
+      "gross_salary": 900000
+    },
+    "id": "L04"
+  },
+  {
+    "style": "english",
+    "text": "Resident, age 35, FY 2024-25, gross 15 lakh, 80C investments 1.5 lakh, nothing else.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 35,
+      "resident": true,
+      "gross_salary": 1500000,
+      "sec_80c": 150000
+    },
+    "id": "L05"
+  },
+  {
+    "style": "english",
+    "text": "FY 2024-25. I am a non-resident aged 40 with Indian salary of 6 lakh. No claims.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 40,
+      "resident": false,
+      "gross_salary": 600000
+    },
+    "id": "L06"
+  },
+  {
+    "style": "english",
+    "text": "Salary 16L, age 33, resident, FY 24-25. NPS extra 50k under 80CCD(1B), no other claims.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 33,
+      "resident": true,
+      "gross_salary": 1600000,
+      "nps_80ccd_1b": 50000
+    },
+    "id": "L07"
+  },
+  {
+    "style": "english",
+    "text": "Resident 29 yo, 2024-25, salary 14 lakh, health insurance for myself 22,000. Nothing else.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 29,
+      "resident": true,
+      "gross_salary": 1400000,
+      "health_self": 22000
+    },
+    "id": "L08"
+  },
+  {
+    "style": "english",
+    "text": "I earn 20 lakh per year (FY 2024-25), resident, age 41, home loan interest 2.4 lakh on the house I live in, loan qualifies for the 2 lakh limit. No other claims.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 41,
+      "resident": true,
+      "gross_salary": 2000000,
+      "home_loan_interest": 240000
+    },
+    "id": "L09"
+  },
+  {
+    "style": "english",
+    "text": "FY 2024-25, age 38, resident. Gross 18L, basic 9L, HRA 3.6L, rent 30,000 a month in Mumbai. No other claims.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 38,
+      "resident": true,
+      "gross_salary": 1800000,
+      "basic_da": 900000,
+      "hra_received": 360000,
+      "rent_paid": 360000,
+      "city": "Mumbai"
+    },
+    "id": "L10"
+  },
+  {
+    "style": "english",
+    "text": "Age 81, resident, FY 2024-25, total salary 11 lakh, no deductions.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 81,
+      "resident": true,
+      "gross_salary": 1100000
+    },
+    "id": "L11"
+  },
+  {
+    "style": "english",
+    "text": "Resident aged 50, FY 2024-25, salary 55 lakh, no deductions at all.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 50,
+      "resident": true,
+      "gross_salary": 5500000
+    },
+    "id": "L12"
+  },
+  {
+    "style": "hinglish",
+    "text": "Meri salary saal ki 10 lakh hai, umar 27, resident hoon, FY 2024-25, koi deduction nahi.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 27,
+      "resident": true,
+      "gross_salary": 1000000
+    },
+    "id": "L13"
+  },
+  {
+    "style": "hinglish",
+    "text": "Bhai 18 lakh package hai poora salary, age 31, India mein hi rehta hoon, 2024-25 ka batao, kuch invest nahi kiya.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 31,
+      "resident": true,
+      "gross_salary": 1800000
+    },
+    "id": "L14"
+  },
+  {
+    "style": "hinglish",
+    "text": "Har mahine 1 lakh salary milti hai, poore 12 mahine, age 29, resident, FY 2024-25, no deduction.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 29,
+      "resident": true,
+      "gross_salary": 1200000
+    },
+    "id": "L15"
+  },
+  {
+    "style": "hinglish",
+    "text": "FY 24-25. Umar 36, resident. Salary 13 lakh, 80C mein 1 lakh dala hai, aur kuch nahi.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 36,
+      "resident": true,
+      "gross_salary": 1300000,
+      "sec_80c": 100000
+    },
+    "id": "L16"
+  },
+  {
+    "style": "hinglish",
+    "text": "Main 65 saal ka resident hoon, 2024-25 mein 8 lakh salary thi, koi claim nahi.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 65,
+      "resident": true,
+      "gross_salary": 800000
+    },
+    "id": "L17"
+  },
+  {
+    "style": "hinglish",
+    "text": "salary 25L yearly, age 42, resident, fy 2024-25, nps 80ccd1b 40k, baki zero",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 42,
+      "resident": true,
+      "gross_salary": 2500000,
+      "nps_80ccd_1b": 40000
+    },
+    "id": "L18"
+  },
+  {
+    "style": "hinglish",
+    "text": "Papa mummy dono senior hain, unka health insurance 45,000 bharta hoon. Meri salary 15 lakh, age 34, resident, 2024-25, aur koi claim nahi.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 34,
+      "resident": true,
+      "gross_salary": 1500000,
+      "health_parents": 45000,
+      "parents_senior": true
+    },
+    "id": "L19"
+  },
+  {
+    "style": "hinglish",
+    "text": "Delhi mein rehta hoon, rent 25k mahina. Salary 14 lakh, basic 7 lakh, HRA 2.8 lakh. Age 30, resident, FY 2024-25, baaki kuch nahi.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "resident": true,
+      "gross_salary": 1400000,
+      "basic_da": 700000,
+      "hra_received": 280000,
+      "rent_paid": 300000,
+      "city": "Delhi"
+    },
+    "id": "L20"
+  },
+  {
+    "style": "hinglish",
+    "text": "Pune mein kiraya 15000 per month. Gross 9 lakh, basic 4 lakh, HRA 1.6 lakh, umar 26, resident, 2024-25, aur kuch nahi.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 26,
+      "resident": true,
+      "gross_salary": 900000,
+      "basic_da": 400000,
+      "hra_received": 160000,
+      "rent_paid": 180000,
+      "city": "Pune"
+    },
+    "id": "L21"
+  },
+  {
+    "style": "hinglish",
+    "text": "Ghar ke loan ka byaj 1.2 lakh, khud rehta hoon usme, 2 lakh limit wala loan hai. Salary 12 lakh, age 39, resident, FY 2024-25, bas itna.",
+    "status": "ok",
+    "fields": {
+      "financial_year": "2024-25",
+      "age": 39,
+      "resident": true,
+      "gross_salary": 1200000,
+      "home_loan_interest": 120000
+    },
+    "id": "L22"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Salary 1 lakh hai, age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary"],
+    "id": "L23"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "My salary is 12 lakh. How much tax?",
+    "status": "clarify",
+    "ask": ["financial_year", "age", "resident"],
+    "id": "L24"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Age 30, resident, FY 2024-25. Kitna tax lagega?",
+    "status": "clarify",
+    "ask": ["gross_salary"],
+    "id": "L25"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "I earn 15 lakh, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["age"],
+    "id": "L26"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "15 lakh salary, age 30, FY 2024-25, no deductions.",
+    "status": "clarify",
+    "ask": ["resident"],
+    "id": "L27"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Salary 15 lakh, age 30, resident, no deductions.",
+    "status": "clarify",
+    "ask": ["financial_year"],
+    "id": "L28"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "FY 2024-25, resident, 30, salary 15 lakh. I pay rent.",
+    "status": "clarify",
+    "ask": ["rent_paid", "basic_da", "hra_received", "city"],
+    "id": "L29"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "2024-25, age 32, resident, salary 12 lakh, HRA milta hai aur rent 20k deta hoon.",
+    "status": "clarify",
+    "ask": ["basic_da", "hra_received", "city"],
+    "id": "L30"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "FY 2024-25, 40, resident, 20 lakh salary. I have a home loan.",
+    "status": "clarify",
+    "ask": ["home_loan_interest"],
+    "id": "L31"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Salary 18 lakh, age 35, resident, FY 2024-25. Kuch 80C investment kiya hai.",
+    "status": "clarify",
+    "ask": ["sec_80c"],
+    "id": "L32"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "FY 2024-25, age 33, resident, 14 lakh. I pay health insurance.",
+    "status": "clarify",
+    "ask": ["health_self", "health_parents"],
+    "id": "L33"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Meri in-hand 85k aati hai, age 27, resident, 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary"],
+    "id": "L34"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Annual 12 lakh hai, har mahine 2 lakh milta hai. Age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary"],
+    "id": "L35"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "I am 28. I was born in 1960. Resident, FY 2024-25, salary 10 lakh.",
+    "status": "clarify",
+    "ask": ["age"],
+    "id": "L36"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Salary 10 lakh, basic 12 lakh, age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary", "basic_da"],
+    "id": "L37"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "No rent at all, I own my flat, but I want HRA on 20k monthly rent. Salary 12 lakh, age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["rent_paid"],
+    "id": "L38"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Main resident hoon, lekin poora saal Dubai mein tha. Salary 30 lakh, age 30, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["resident"],
+    "id": "L39"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Tax for FY 2024-25, AY 2024-25. Age 30, resident, salary 10 lakh.",
+    "status": "clarify",
+    "ask": ["financial_year"],
+    "id": "L40"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "80C mein kuch nahi dala. Waise 80C mein 1.5 lakh PPF hai. Salary 12 lakh, age 30, resident, 2024-25.",
+    "status": "clarify",
+    "ask": ["sec_80c"],
+    "id": "L41"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Parents 55 saal ke hain, unke liye senior citizen wala 50k health claim chahiye. Salary 15 lakh, age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["parents_senior"],
+    "id": "L42"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "I have no home loan. My home loan interest is 3 lakh. 18 lakh salary, 35, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["home_loan_interest"],
+    "id": "L43"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Monthly 50k salary, Form 16 shows 9 lakh for the year. Age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary"],
+    "id": "L44"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Rent 10k per month, total yearly rent 3 lakh. Delhi. Salary 10L, basic 5L, HRA 2L, age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["rent_paid"],
+    "id": "L45"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Health premium 20k hai, preventive checkup 30k usi ke andar. Salary 12 lakh, age 30, resident, 2024-25.",
+    "status": "clarify",
+    "ask": ["health_self", "preventive_self"],
+    "id": "L46"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Salary 8 lakh ya shayad 11 lakh, confirm nahi. Age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary"],
+    "id": "L47"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "HRA is 3 lakh out of a gross salary of 2 lakh. Age 30, resident, FY 2024-25.",
+    "status": "clarify",
+    "ask": ["gross_salary", "hra_received"],
+    "id": "L48"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Age 30, resident, salary 12 lakh for this year.",
+    "status": "clarify",
+    "ask": ["financial_year"],
+    "id": "L49"
+  },
+  {
+    "style": "incomplete_or_contradictory",
+    "text": "Mujhe tax bachana hai, batao kitna lagega.",
+    "status": "clarify",
+    "ask": ["gross_salary", "age", "resident", "financial_year"],
+    "id": "L50"
+  }
+]

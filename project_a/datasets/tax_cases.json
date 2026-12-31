@@ -1,0 +1,3348 @@
+[
+ {
+  "id": "T001",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 374000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T002",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 374990
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T003",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 375000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T004",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 375010
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T005",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 376000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T006",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 774000
+  },
+  "expected_old": 59590,
+  "expected_new": 0
+ },
+ {
+  "id": "T007",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 774990
+  },
+  "expected_old": 59800,
+  "expected_new": 0
+ },
+ {
+  "id": "T008",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 775000
+  },
+  "expected_old": 59800,
+  "expected_new": 0
+ },
+ {
+  "id": "T009",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 775010
+  },
+  "expected_old": 59800,
+  "expected_new": 10
+ },
+ {
+  "id": "T010",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 776000
+  },
+  "expected_old": 60010,
+  "expected_new": 1040
+ },
+ {
+  "id": "T011",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1074000
+  },
+  "expected_old": 124490,
+  "expected_new": 51900
+ },
+ {
+  "id": "T012",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1074990
+  },
+  "expected_old": 124800,
+  "expected_new": 52000
+ },
+ {
+  "id": "T013",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1075000
+  },
+  "expected_old": 124800,
+  "expected_new": 52000
+ },
+ {
+  "id": "T014",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1075010
+  },
+  "expected_old": 124800,
+  "expected_new": 52000
+ },
+ {
+  "id": "T015",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1076000
+  },
+  "expected_old": 125110,
+  "expected_new": 52160
+ },
+ {
+  "id": "T016",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1274000
+  },
+  "expected_old": 186890,
+  "expected_new": 83040
+ },
+ {
+  "id": "T017",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1274990
+  },
+  "expected_old": 187200,
+  "expected_new": 83200
+ },
+ {
+  "id": "T018",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1275000
+  },
+  "expected_old": 187200,
+  "expected_new": 83200
+ },
+ {
+  "id": "T019",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1275010
+  },
+  "expected_old": 187200,
+  "expected_new": 83200
+ },
+ {
+  "id": "T020",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1276000
+  },
+  "expected_old": 187510,
+  "expected_new": 83410
+ },
+ {
+  "id": "T021",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1574000
+  },
+  "expected_old": 280490,
+  "expected_new": 145390
+ },
+ {
+  "id": "T022",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1574990
+  },
+  "expected_old": 280800,
+  "expected_new": 145600
+ },
+ {
+  "id": "T023",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1575000
+  },
+  "expected_old": 280800,
+  "expected_new": 145600
+ },
+ {
+  "id": "T024",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1575010
+  },
+  "expected_old": 280800,
+  "expected_new": 145600
+ },
+ {
+  "id": "T025",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1576000
+  },
+  "expected_old": 281110,
+  "expected_new": 145910
+ },
+ {
+  "id": "T026",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 299000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T027",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 299990
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T028",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 300000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T029",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 300010
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T030",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 301000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T031",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 549000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T032",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 549990
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T033",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 550000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T034",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 550010
+  },
+  "expected_old": 13000,
+  "expected_new": 0
+ },
+ {
+  "id": "T035",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 551000
+  },
+  "expected_old": 13210,
+  "expected_new": 0
+ },
+ {
+  "id": "T036",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1049000
+  },
+  "expected_old": 116790,
+  "expected_new": 49300
+ },
+ {
+  "id": "T037",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1049990
+  },
+  "expected_old": 117000,
+  "expected_new": 49400
+ },
+ {
+  "id": "T038",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1050000
+  },
+  "expected_old": 117000,
+  "expected_new": 49400
+ },
+ {
+  "id": "T039",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1050010
+  },
+  "expected_old": 117000,
+  "expected_new": 49400
+ },
+ {
+  "id": "T040",
+  "group": "slab",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1051000
+  },
+  "expected_old": 117310,
+  "expected_new": 49500
+ },
+ {
+  "id": "T041",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 770000
+  },
+  "expected_old": 58760,
+  "expected_new": 0
+ },
+ {
+  "id": "T042",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 775100
+  },
+  "expected_old": 59820,
+  "expected_new": 100
+ },
+ {
+  "id": "T043",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 780000
+  },
+  "expected_old": 60840,
+  "expected_new": 5200
+ },
+ {
+  "id": "T044",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 790000
+  },
+  "expected_old": 62920,
+  "expected_new": 15600
+ },
+ {
+  "id": "T045",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 795000
+  },
+  "expected_old": 63960,
+  "expected_new": 20800
+ },
+ {
+  "id": "T046",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 797220
+  },
+  "expected_old": 64420,
+  "expected_new": 23110
+ },
+ {
+  "id": "T047",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 797230
+  },
+  "expected_old": 64420,
+  "expected_new": 23110
+ },
+ {
+  "id": "T048",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 805000
+  },
+  "expected_old": 66040,
+  "expected_new": 23920
+ },
+ {
+  "id": "T049",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 545000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T050",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 550100
+  },
+  "expected_old": 13020,
+  "expected_new": 0
+ },
+ {
+  "id": "T051",
+  "group": "rebate",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 555000
+  },
+  "expected_old": 14040,
+  "expected_new": 0
+ },
+ {
+  "id": "T052",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5074990
+  },
+  "expected_old": 1390990,
+  "expected_new": 1237600
+ },
+ {
+  "id": "T053",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5075000
+  },
+  "expected_old": 1391000,
+  "expected_new": 1237600
+ },
+ {
+  "id": "T054",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5075010
+  },
+  "expected_old": 1391010,
+  "expected_new": 1237610
+ },
+ {
+  "id": "T055",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5076000
+  },
+  "expected_old": 1392040,
+  "expected_new": 1238640
+ },
+ {
+  "id": "T056",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5175000
+  },
+  "expected_old": 1495000,
+  "expected_new": 1341600
+ },
+ {
+  "id": "T057",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 6075000
+  },
+  "expected_old": 1853280,
+  "expected_new": 1704560
+ },
+ {
+  "id": "T058",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 8075000
+  },
+  "expected_old": 2539680,
+  "expected_new": 2390960
+ },
+ {
+  "id": "T059",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5050000
+  },
+  "expected_old": 1365000,
+  "expected_new": 1229800
+ },
+ {
+  "id": "T060",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5051000
+  },
+  "expected_old": 1366040,
+  "expected_new": 1230110
+ },
+ {
+  "id": "T061",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 5150000
+  },
+  "expected_old": 1469000,
+  "expected_new": 1315600
+ },
+ {
+  "id": "T062",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10074990
+  },
+  "expected_old": 3243490,
+  "expected_new": 3077360
+ },
+ {
+  "id": "T063",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10075000
+  },
+  "expected_old": 3243500,
+  "expected_new": 3077360
+ },
+ {
+  "id": "T064",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10075010
+  },
+  "expected_old": 3243510,
+  "expected_new": 3077370
+ },
+ {
+  "id": "T065",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10076000
+  },
+  "expected_old": 3244540,
+  "expected_new": 3078400
+ },
+ {
+  "id": "T066",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10175000
+  },
+  "expected_old": 3347500,
+  "expected_new": 3181360
+ },
+ {
+  "id": "T067",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 11075000
+  },
+  "expected_old": 3731520,
+  "expected_new": 3576040
+ },
+ {
+  "id": "T068",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 13075000
+  },
+  "expected_old": 4449120,
+  "expected_new": 4293640
+ },
+ {
+  "id": "T069",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10050000
+  },
+  "expected_old": 3217500,
+  "expected_new": 3068780
+ },
+ {
+  "id": "T070",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10051000
+  },
+  "expected_old": 3218540,
+  "expected_new": 3069120
+ },
+ {
+  "id": "T071",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 10150000
+  },
+  "expected_old": 3321500,
+  "expected_new": 3155360
+ },
+ {
+  "id": "T072",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20074990
+  },
+  "expected_old": 6977740,
+  "expected_new": 6805240
+ },
+ {
+  "id": "T073",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20075000
+  },
+  "expected_old": 6977750,
+  "expected_new": 6805240
+ },
+ {
+  "id": "T074",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20075010
+  },
+  "expected_old": 6977760,
+  "expected_new": 6805250
+ },
+ {
+  "id": "T075",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20076000
+  },
+  "expected_old": 6978790,
+  "expected_new": 6806280
+ },
+ {
+  "id": "T076",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20175000
+  },
+  "expected_old": 7081750,
+  "expected_new": 6909240
+ },
+ {
+  "id": "T077",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 21075000
+  },
+  "expected_old": 7956000,
+  "expected_new": 7787000
+ },
+ {
+  "id": "T078",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 23075000
+  },
+  "expected_old": 8736000,
+  "expected_new": 8567000
+ },
+ {
+  "id": "T079",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20050000
+  },
+  "expected_old": 6951750,
+  "expected_new": 6796270
+ },
+ {
+  "id": "T080",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20051000
+  },
+  "expected_old": 6952790,
+  "expected_new": 6796630
+ },
+ {
+  "id": "T081",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 20150000
+  },
+  "expected_old": 7055750,
+  "expected_new": 6883240
+ },
+ {
+  "id": "T082",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50074990
+  },
+  "expected_old": 19282240,
+  "expected_new": 19097000
+ },
+ {
+  "id": "T083",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50075000
+  },
+  "expected_old": 19282250,
+  "expected_new": 19097000
+ },
+ {
+  "id": "T084",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50075010
+  },
+  "expected_old": 19282260,
+  "expected_new": 19097000
+ },
+ {
+  "id": "T085",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50076000
+  },
+  "expected_old": 19283290,
+  "expected_new": 19097390
+ },
+ {
+  "id": "T086",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50175000
+  },
+  "expected_old": 19386250,
+  "expected_new": 19136000
+ },
+ {
+  "id": "T087",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 51075000
+  },
+  "expected_old": 20322250,
+  "expected_new": 19487000
+ },
+ {
+  "id": "T088",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 53075000
+  },
+  "expected_old": 22397860,
+  "expected_new": 20267000
+ },
+ {
+  "id": "T089",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50050000
+  },
+  "expected_old": 19256250,
+  "expected_new": 19087250
+ },
+ {
+  "id": "T090",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50051000
+  },
+  "expected_old": 19257290,
+  "expected_new": 19087640
+ },
+ {
+  "id": "T091",
+  "group": "surcharge",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 50150000
+  },
+  "expected_old": 19360250,
+  "expected_new": 19126250
+ },
+ {
+  "id": "T092",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 0,
+   "city": "Delhi"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T093",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 50000,
+   "city": "Delhi"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T094",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 60000,
+   "city": "Delhi"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T095",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 180000,
+   "city": "Delhi"
+  },
+  "expected_old": 219960,
+  "expected_new": 130000
+ },
+ {
+  "id": "T096",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 600000,
+   "city": "Delhi"
+  },
+  "expected_old": 182520,
+  "expected_new": 130000
+ },
+ {
+  "id": "T097",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 0,
+   "city": "Mumbai"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T098",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 50000,
+   "city": "Mumbai"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T099",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 60000,
+   "city": "Mumbai"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T100",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 180000,
+   "city": "Mumbai"
+  },
+  "expected_old": 219960,
+  "expected_new": 130000
+ },
+ {
+  "id": "T101",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 600000,
+   "city": "Mumbai"
+  },
+  "expected_old": 182520,
+  "expected_new": 130000
+ },
+ {
+  "id": "T102",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 0,
+   "city": "Pune"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T103",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 50000,
+   "city": "Pune"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T104",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 60000,
+   "city": "Pune"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T105",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 180000,
+   "city": "Pune"
+  },
+  "expected_old": 219960,
+  "expected_new": 130000
+ },
+ {
+  "id": "T106",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 600000,
+   "city": "Pune"
+  },
+  "expected_old": 182520,
+  "expected_new": 130000
+ },
+ {
+  "id": "T107",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 0,
+   "city": "Jaipur"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T108",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 50000,
+   "city": "Jaipur"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T109",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 60000,
+   "city": "Jaipur"
+  },
+  "expected_old": 257400,
+  "expected_new": 130000
+ },
+ {
+  "id": "T110",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 180000,
+   "city": "Jaipur"
+  },
+  "expected_old": 219960,
+  "expected_new": 130000
+ },
+ {
+  "id": "T111",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 600000,
+   "city": "Jaipur"
+  },
+  "expected_old": 182520,
+  "expected_new": 130000
+ },
+ {
+  "id": "T112",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 1000,
+   "rent_paid": 480000,
+   "city": "Delhi"
+  },
+  "expected_old": 350690,
+  "expected_new": 215800
+ },
+ {
+  "id": "T113",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 1000,
+   "rent_paid": 480000,
+   "city": "Pune"
+  },
+  "expected_old": 350690,
+  "expected_new": 215800
+ },
+ {
+  "id": "T114",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 100000,
+   "rent_paid": 480000,
+   "city": "Delhi"
+  },
+  "expected_old": 319800,
+  "expected_new": 215800
+ },
+ {
+  "id": "T115",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 100000,
+   "rent_paid": 480000,
+   "city": "Pune"
+  },
+  "expected_old": 319800,
+  "expected_new": 215800
+ },
+ {
+  "id": "T116",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 299999,
+   "rent_paid": 480000,
+   "city": "Delhi"
+  },
+  "expected_old": 257400,
+  "expected_new": 215800
+ },
+ {
+  "id": "T117",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 299999,
+   "rent_paid": 480000,
+   "city": "Pune"
+  },
+  "expected_old": 276120,
+  "expected_new": 215800
+ },
+ {
+  "id": "T118",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 300000,
+   "rent_paid": 480000,
+   "city": "Delhi"
+  },
+  "expected_old": 257400,
+  "expected_new": 215800
+ },
+ {
+  "id": "T119",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 300000,
+   "rent_paid": 480000,
+   "city": "Pune"
+  },
+  "expected_old": 276120,
+  "expected_new": 215800
+ },
+ {
+  "id": "T120",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 400000,
+   "rent_paid": 480000,
+   "city": "Delhi"
+  },
+  "expected_old": 257400,
+  "expected_new": 215800
+ },
+ {
+  "id": "T121",
+  "group": "hra",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1800000,
+   "basic_da": 600000,
+   "hra_received": 400000,
+   "rent_paid": 480000,
+   "city": "Pune"
+  },
+  "expected_old": 276120,
+  "expected_new": 215800
+ },
+ {
+  "id": "T122",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 0,
+   "nps_80ccd_1b": 0
+  },
+  "expected_old": 288600,
+  "expected_new": 153400
+ },
+ {
+  "id": "T123",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 0,
+   "nps_80ccd_1b": 49999
+  },
+  "expected_old": 273000,
+  "expected_new": 153400
+ },
+ {
+  "id": "T124",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 0,
+   "nps_80ccd_1b": 50000
+  },
+  "expected_old": 273000,
+  "expected_new": 153400
+ },
+ {
+  "id": "T125",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 0,
+   "nps_80ccd_1b": 80000
+  },
+  "expected_old": 273000,
+  "expected_new": 153400
+ },
+ {
+  "id": "T126",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 50000,
+   "nps_80ccd_1b": 0
+  },
+  "expected_old": 273000,
+  "expected_new": 153400
+ },
+ {
+  "id": "T127",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 50000,
+   "nps_80ccd_1b": 49999
+  },
+  "expected_old": 257400,
+  "expected_new": 153400
+ },
+ {
+  "id": "T128",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 50000,
+   "nps_80ccd_1b": 50000
+  },
+  "expected_old": 257400,
+  "expected_new": 153400
+ },
+ {
+  "id": "T129",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 50000,
+   "nps_80ccd_1b": 80000
+  },
+  "expected_old": 257400,
+  "expected_new": 153400
+ },
+ {
+  "id": "T130",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 149999,
+   "nps_80ccd_1b": 0
+  },
+  "expected_old": 241800,
+  "expected_new": 153400
+ },
+ {
+  "id": "T131",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 149999,
+   "nps_80ccd_1b": 49999
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T132",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 149999,
+   "nps_80ccd_1b": 50000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T133",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 149999,
+   "nps_80ccd_1b": 80000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T134",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150000,
+   "nps_80ccd_1b": 0
+  },
+  "expected_old": 241800,
+  "expected_new": 153400
+ },
+ {
+  "id": "T135",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150000,
+   "nps_80ccd_1b": 49999
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T136",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150000,
+   "nps_80ccd_1b": 50000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T137",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150000,
+   "nps_80ccd_1b": 80000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T138",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150001,
+   "nps_80ccd_1b": 0
+  },
+  "expected_old": 241800,
+  "expected_new": 153400
+ },
+ {
+  "id": "T139",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150001,
+   "nps_80ccd_1b": 49999
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T140",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150001,
+   "nps_80ccd_1b": 50000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T141",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 150001,
+   "nps_80ccd_1b": 80000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T142",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 300000,
+   "nps_80ccd_1b": 0
+  },
+  "expected_old": 241800,
+  "expected_new": 153400
+ },
+ {
+  "id": "T143",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 300000,
+   "nps_80ccd_1b": 49999
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T144",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 300000,
+   "nps_80ccd_1b": 50000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T145",
+  "group": "80c_nps",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "sec_80c": 300000,
+   "nps_80ccd_1b": 80000
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T146",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": false
+  },
+  "expected_old": 226200,
+  "expected_new": 109200
+ },
+ {
+  "id": "T147",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 0,
+   "health_parents": 40000,
+   "parents_senior": false
+  },
+  "expected_old": 218400,
+  "expected_new": 109200
+ },
+ {
+  "id": "T148",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 0,
+   "health_parents": 40000,
+   "parents_senior": true
+  },
+  "expected_old": 213720,
+  "expected_new": 109200
+ },
+ {
+  "id": "T149",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 0,
+   "health_parents": 60000,
+   "parents_senior": true
+  },
+  "expected_old": 210600,
+  "expected_new": 109200
+ },
+ {
+  "id": "T150",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 20000,
+   "health_parents": 0,
+   "parents_senior": false
+  },
+  "expected_old": 219960,
+  "expected_new": 109200
+ },
+ {
+  "id": "T151",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 20000,
+   "health_parents": 40000,
+   "parents_senior": false
+  },
+  "expected_old": 212160,
+  "expected_new": 109200
+ },
+ {
+  "id": "T152",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 20000,
+   "health_parents": 40000,
+   "parents_senior": true
+  },
+  "expected_old": 207480,
+  "expected_new": 109200
+ },
+ {
+  "id": "T153",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 20000,
+   "health_parents": 60000,
+   "parents_senior": true
+  },
+  "expected_old": 204360,
+  "expected_new": 109200
+ },
+ {
+  "id": "T154",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 25000,
+   "health_parents": 0,
+   "parents_senior": false
+  },
+  "expected_old": 218400,
+  "expected_new": 109200
+ },
+ {
+  "id": "T155",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 25000,
+   "health_parents": 40000,
+   "parents_senior": false
+  },
+  "expected_old": 210600,
+  "expected_new": 109200
+ },
+ {
+  "id": "T156",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 25000,
+   "health_parents": 40000,
+   "parents_senior": true
+  },
+  "expected_old": 205920,
+  "expected_new": 109200
+ },
+ {
+  "id": "T157",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 25000,
+   "health_parents": 60000,
+   "parents_senior": true
+  },
+  "expected_old": 202800,
+  "expected_new": 109200
+ },
+ {
+  "id": "T158",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 30000,
+   "health_parents": 0,
+   "parents_senior": false
+  },
+  "expected_old": 218400,
+  "expected_new": 109200
+ },
+ {
+  "id": "T159",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 30000,
+   "health_parents": 40000,
+   "parents_senior": false
+  },
+  "expected_old": 210600,
+  "expected_new": 109200
+ },
+ {
+  "id": "T160",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 30000,
+   "health_parents": 40000,
+   "parents_senior": true
+  },
+  "expected_old": 205920,
+  "expected_new": 109200
+ },
+ {
+  "id": "T161",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 30000,
+   "health_parents": 60000,
+   "parents_senior": true
+  },
+  "expected_old": 202800,
+  "expected_new": 109200
+ },
+ {
+  "id": "T162",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 60000,
+   "health_parents": 0,
+   "parents_senior": false
+  },
+  "expected_old": 218400,
+  "expected_new": 109200
+ },
+ {
+  "id": "T163",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 60000,
+   "health_parents": 40000,
+   "parents_senior": false
+  },
+  "expected_old": 210600,
+  "expected_new": 109200
+ },
+ {
+  "id": "T164",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 60000,
+   "health_parents": 40000,
+   "parents_senior": true
+  },
+  "expected_old": 205920,
+  "expected_new": 109200
+ },
+ {
+  "id": "T165",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 60000,
+   "health_parents": 60000,
+   "parents_senior": true
+  },
+  "expected_old": 202800,
+  "expected_new": 109200
+ },
+ {
+  "id": "T166",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 22000,
+   "preventive_self": 1000
+  },
+  "expected_old": 219340,
+  "expected_new": 109200
+ },
+ {
+  "id": "T167",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_parents": 30000,
+   "preventive_parents": 1000,
+   "parents_senior": true
+  },
+  "expected_old": 216840,
+  "expected_new": 109200
+ },
+ {
+  "id": "T168",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 22000,
+   "preventive_self": 5000
+  },
+  "expected_old": 219340,
+  "expected_new": 109200
+ },
+ {
+  "id": "T169",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_parents": 30000,
+   "preventive_parents": 5000,
+   "parents_senior": true
+  },
+  "expected_old": 216840,
+  "expected_new": 109200
+ },
+ {
+  "id": "T170",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_self": 22000,
+   "preventive_self": 8000
+  },
+  "expected_old": 220270,
+  "expected_new": 109200
+ },
+ {
+  "id": "T171",
+  "group": "80d",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1400000,
+   "health_parents": 30000,
+   "preventive_parents": 8000,
+   "parents_senior": true
+  },
+  "expected_old": 217780,
+  "expected_new": 109200
+ },
+ {
+  "id": "T172",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 0,
+   "home_loan_2lakh": true
+  },
+  "expected_old": 288600,
+  "expected_new": 153400
+ },
+ {
+  "id": "T173",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 0,
+   "home_loan_2lakh": false
+  },
+  "expected_old": 288600,
+  "expected_new": 153400
+ },
+ {
+  "id": "T174",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 100000,
+   "home_loan_2lakh": true
+  },
+  "expected_old": 257400,
+  "expected_new": 153400
+ },
+ {
+  "id": "T175",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 100000,
+   "home_loan_2lakh": false
+  },
+  "expected_old": 279240,
+  "expected_new": 153400
+ },
+ {
+  "id": "T176",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 199999,
+   "home_loan_2lakh": true
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T177",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 199999,
+   "home_loan_2lakh": false
+  },
+  "expected_old": 279240,
+  "expected_new": 153400
+ },
+ {
+  "id": "T178",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 200000,
+   "home_loan_2lakh": true
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T179",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 200000,
+   "home_loan_2lakh": false
+  },
+  "expected_old": 279240,
+  "expected_new": 153400
+ },
+ {
+  "id": "T180",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 200001,
+   "home_loan_2lakh": true
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T181",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 200001,
+   "home_loan_2lakh": false
+  },
+  "expected_old": 279240,
+  "expected_new": 153400
+ },
+ {
+  "id": "T182",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 500000,
+   "home_loan_2lakh": true
+  },
+  "expected_old": 226200,
+  "expected_new": 153400
+ },
+ {
+  "id": "T183",
+  "group": "home_loan",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1600000,
+   "home_loan_interest": 500000,
+   "home_loan_2lakh": false
+  },
+  "expected_old": 279240,
+  "expected_new": 153400
+ },
+ {
+  "id": "T184",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 59,
+   "resident": true,
+   "gross_salary": 350000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T185",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 59,
+   "resident": true,
+   "gross_salary": 550000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T186",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 59,
+   "resident": true,
+   "gross_salary": 900000
+  },
+  "expected_old": 85800,
+  "expected_new": 33800
+ },
+ {
+  "id": "T187",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 59,
+   "resident": false,
+   "gross_salary": 350000
+  },
+  "expected_old": 2600,
+  "expected_new": 0
+ },
+ {
+  "id": "T188",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 59,
+   "resident": false,
+   "gross_salary": 550000
+  },
+  "expected_old": 13000,
+  "expected_new": 9100
+ },
+ {
+  "id": "T189",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 59,
+   "resident": false,
+   "gross_salary": 900000
+  },
+  "expected_old": 85800,
+  "expected_new": 33800
+ },
+ {
+  "id": "T190",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 60,
+   "resident": true,
+   "gross_salary": 350000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T191",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 60,
+   "resident": true,
+   "gross_salary": 550000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T192",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 60,
+   "resident": true,
+   "gross_salary": 900000
+  },
+  "expected_old": 83200,
+  "expected_new": 33800
+ },
+ {
+  "id": "T193",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 60,
+   "resident": false,
+   "gross_salary": 350000
+  },
+  "expected_old": 2600,
+  "expected_new": 0
+ },
+ {
+  "id": "T194",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 60,
+   "resident": false,
+   "gross_salary": 550000
+  },
+  "expected_old": 13000,
+  "expected_new": 9100
+ },
+ {
+  "id": "T195",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 60,
+   "resident": false,
+   "gross_salary": 900000
+  },
+  "expected_old": 85800,
+  "expected_new": 33800
+ },
+ {
+  "id": "T196",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 79,
+   "resident": true,
+   "gross_salary": 350000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T197",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 79,
+   "resident": true,
+   "gross_salary": 550000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T198",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 79,
+   "resident": true,
+   "gross_salary": 900000
+  },
+  "expected_old": 83200,
+  "expected_new": 33800
+ },
+ {
+  "id": "T199",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 79,
+   "resident": false,
+   "gross_salary": 350000
+  },
+  "expected_old": 2600,
+  "expected_new": 0
+ },
+ {
+  "id": "T200",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 79,
+   "resident": false,
+   "gross_salary": 550000
+  },
+  "expected_old": 13000,
+  "expected_new": 9100
+ },
+ {
+  "id": "T201",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 79,
+   "resident": false,
+   "gross_salary": 900000
+  },
+  "expected_old": 85800,
+  "expected_new": 33800
+ },
+ {
+  "id": "T202",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 80,
+   "resident": true,
+   "gross_salary": 350000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T203",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 80,
+   "resident": true,
+   "gross_salary": 550000
+  },
+  "expected_old": 0,
+  "expected_new": 0
+ },
+ {
+  "id": "T204",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 80,
+   "resident": true,
+   "gross_salary": 900000
+  },
+  "expected_old": 72800,
+  "expected_new": 33800
+ },
+ {
+  "id": "T205",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 80,
+   "resident": false,
+   "gross_salary": 350000
+  },
+  "expected_old": 2600,
+  "expected_new": 0
+ },
+ {
+  "id": "T206",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 80,
+   "resident": false,
+   "gross_salary": 550000
+  },
+  "expected_old": 13000,
+  "expected_new": 9100
+ },
+ {
+  "id": "T207",
+  "group": "age_residency",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 80,
+   "resident": false,
+   "gross_salary": 900000
+  },
+  "expected_old": 85800,
+  "expected_new": 33800
+ },
+ {
+  "id": "T208",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200004
+  },
+  "expected_old": 163800,
+  "expected_new": 71500
+ },
+ {
+  "id": "T209",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200005
+  },
+  "expected_old": 163800,
+  "expected_new": 71500
+ },
+ {
+  "id": "T210",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200006
+  },
+  "expected_old": 163800,
+  "expected_new": 71500
+ },
+ {
+  "id": "T211",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200014
+  },
+  "expected_old": 163800,
+  "expected_new": 71500
+ },
+ {
+  "id": "T212",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200015
+  },
+  "expected_old": 163810,
+  "expected_new": 71500
+ },
+ {
+  "id": "T213",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200016
+  },
+  "expected_old": 163810,
+  "expected_new": 71500
+ },
+ {
+  "id": "T214",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200024
+  },
+  "expected_old": 163810,
+  "expected_new": 71500
+ },
+ {
+  "id": "T215",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200025
+  },
+  "expected_old": 163810,
+  "expected_new": 71500
+ },
+ {
+  "id": "T216",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200033
+  },
+  "expected_old": 163810,
+  "expected_new": 71500
+ },
+ {
+  "id": "T217",
+  "group": "rounding",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 30,
+   "resident": true,
+   "gross_salary": 1200035
+  },
+  "expected_old": 163810,
+  "expected_new": 71510
+ },
+ {
+  "id": "T218",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1165000,
+   "basic_da": 437000,
+   "hra_received": 218500,
+   "rent_paid": 130000,
+   "city": "Delhi",
+   "sec_80c": 126500,
+   "health_self": 28500,
+   "home_loan_interest": 241500
+  },
+  "expected_old": 49860,
+  "expected_new": 66040
+ },
+ {
+  "id": "T219",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 2128000,
+   "basic_da": 967000,
+   "hra_received": 483500,
+   "rent_paid": 96000,
+   "city": "Pune",
+   "sec_80c": 7000,
+   "health_self": 24500,
+   "home_loan_interest": 221500
+  },
+  "expected_old": 381110,
+  "expected_new": 318140
+ },
+ {
+  "id": "T220",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 2234000,
+   "basic_da": 922000,
+   "hra_received": 461000,
+   "rent_paid": 712000,
+   "city": "Pune",
+   "sec_80c": 68000,
+   "health_self": 14500,
+   "home_loan_interest": 52000
+  },
+  "expected_old": 329380,
+  "expected_new": 351210
+ },
+ {
+  "id": "T221",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1265500,
+   "basic_da": 625000,
+   "hra_received": 312500,
+   "rent_paid": 26000,
+   "city": "Delhi",
+   "sec_80c": 97500,
+   "health_self": 13500,
+   "home_loan_interest": 216000
+  },
+  "expected_old": 97140,
+  "expected_new": 81720
+ },
+ {
+  "id": "T222",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 2100500,
+   "basic_da": 1043000,
+   "hra_received": 521500,
+   "rent_paid": 896000,
+   "city": "Pune",
+   "sec_80c": 141500,
+   "health_self": 14500,
+   "home_loan_interest": 176500
+  },
+  "expected_old": 210850,
+  "expected_new": 309560
+ },
+ {
+  "id": "T223",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 1418500,
+   "basic_da": 536000,
+   "hra_received": 268000,
+   "rent_paid": 470000,
+   "city": "Pune",
+   "sec_80c": 5500,
+   "health_self": 26500,
+   "home_loan_interest": 284500
+  },
+  "expected_old": 101110,
+  "expected_new": 113050
+ },
+ {
+  "id": "T224",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 1965000,
+   "basic_da": 957000,
+   "hra_received": 478500,
+   "rent_paid": 644000,
+   "city": "Pune",
+   "sec_80c": 30500,
+   "health_self": 21000,
+   "home_loan_interest": 256000
+  },
+  "expected_old": 204580,
+  "expected_new": 267280
+ },
+ {
+  "id": "T225",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 1723500,
+   "basic_da": 732000,
+   "hra_received": 366000,
+   "rent_paid": 310000,
+   "city": "Pune",
+   "sec_80c": 150000,
+   "health_self": 31500,
+   "home_loan_interest": 258500
+  },
+  "expected_old": 136250,
+  "expected_new": 191930
+ },
+ {
+  "id": "T226",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1705500,
+   "basic_da": 702000,
+   "hra_received": 351000,
+   "rent_paid": 491000,
+   "city": "Delhi",
+   "sec_80c": 190000,
+   "health_self": 25500,
+   "home_loan_interest": 212000
+  },
+  "expected_old": 102340,
+  "expected_new": 186320
+ },
+ {
+  "id": "T227",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 63,
+   "resident": true,
+   "gross_salary": 2048500,
+   "basic_da": 980000,
+   "hra_received": 490000,
+   "rent_paid": 561000,
+   "city": "Pune",
+   "sec_80c": 22000,
+   "health_self": 28000,
+   "home_loan_interest": 260000
+  },
+  "expected_old": 226560,
+  "expected_new": 293330
+ },
+ {
+  "id": "T228",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 1218500,
+   "basic_da": 410000,
+   "hra_received": 205000,
+   "rent_paid": 266000,
+   "city": "Pune",
+   "sec_80c": 94500,
+   "health_self": 31000,
+   "home_loan_interest": 15000
+  },
+  "expected_old": 89960,
+  "expected_new": 74390
+ },
+ {
+  "id": "T229",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 63,
+   "resident": true,
+   "gross_salary": 1582000,
+   "basic_da": 780000,
+   "hra_received": 390000,
+   "rent_paid": 720000,
+   "city": "Pune",
+   "sec_80c": 165500,
+   "health_self": 10500,
+   "home_loan_interest": 86000
+  },
+  "expected_old": 108890,
+  "expected_new": 147780
+ },
+ {
+  "id": "T230",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1744000,
+   "basic_da": 814000,
+   "hra_received": 407000,
+   "rent_paid": 789000,
+   "city": "Delhi",
+   "sec_80c": 138000,
+   "health_self": 35000,
+   "home_loan_interest": 118500
+  },
+  "expected_old": 118720,
+  "expected_new": 198330
+ },
+ {
+  "id": "T231",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 63,
+   "resident": true,
+   "gross_salary": 1691000,
+   "basic_da": 714000,
+   "hra_received": 357000,
+   "rent_paid": 591000,
+   "city": "Pune",
+   "sec_80c": 117500,
+   "health_self": 17000,
+   "home_loan_interest": 280500
+  },
+  "expected_old": 120920,
+  "expected_new": 181790
+ },
+ {
+  "id": "T232",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 2336000,
+   "basic_da": 923000,
+   "hra_received": 461500,
+   "rent_paid": 392000,
+   "city": "Delhi",
+   "sec_80c": 132500,
+   "health_self": 35500,
+   "home_loan_interest": 105000
+  },
+  "expected_old": 342830,
+  "expected_new": 383030
+ },
+ {
+  "id": "T233",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1958000,
+   "basic_da": 736000,
+   "hra_received": 368000,
+   "rent_paid": 492000,
+   "city": "Pune",
+   "sec_80c": 145500,
+   "health_self": 35000,
+   "home_loan_interest": 102000
+  },
+  "expected_old": 223420,
+  "expected_new": 265100
+ },
+ {
+  "id": "T234",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 82,
+   "resident": true,
+   "gross_salary": 1843500,
+   "basic_da": 816000,
+   "hra_received": 408000,
+   "rent_paid": 365000,
+   "city": "Pune",
+   "sec_80c": 88500,
+   "health_self": 0,
+   "home_loan_interest": 275500
+  },
+  "expected_old": 173140,
+  "expected_new": 229370
+ },
+ {
+  "id": "T235",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 63,
+   "resident": true,
+   "gross_salary": 2025000,
+   "basic_da": 853000,
+   "hra_received": 426500,
+   "rent_paid": 469000,
+   "city": "Delhi",
+   "sec_80c": 58500,
+   "health_self": 11000,
+   "home_loan_interest": 281500
+  },
+  "expected_old": 214800,
+  "expected_new": 286000
+ },
+ {
+  "id": "T236",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1888500,
+   "basic_da": 898000,
+   "hra_received": 449000,
+   "rent_paid": 817000,
+   "city": "Pune",
+   "sec_80c": 8000,
+   "health_self": 4500,
+   "home_loan_interest": 42500
+  },
+  "expected_old": 249380,
+  "expected_new": 243410
+ },
+ {
+  "id": "T237",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 82,
+   "resident": true,
+   "gross_salary": 2384500,
+   "basic_da": 1188000,
+   "hra_received": 594000,
+   "rent_paid": 29000,
+   "city": "Pune",
+   "sec_80c": 63500,
+   "health_self": 17000,
+   "home_loan_interest": 56000
+  },
+  "expected_old": 477780,
+  "expected_new": 398160
+ },
+ {
+  "id": "T238",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 2551500,
+   "basic_da": 1116000,
+   "hra_received": 558000,
+   "rent_paid": 705000,
+   "city": "Pune",
+   "sec_80c": 17500,
+   "health_self": 10500,
+   "home_loan_interest": 81500
+  },
+  "expected_old": 412030,
+  "expected_new": 450270
+ },
+ {
+  "id": "T239",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 45,
+   "resident": true,
+   "gross_salary": 1392000,
+   "basic_da": 561000,
+   "hra_received": 280500,
+   "rent_paid": 279000,
+   "city": "Pune",
+   "sec_80c": 116000,
+   "health_self": 20500,
+   "home_loan_interest": 254000
+  },
+  "expected_old": 71780,
+  "expected_new": 107540
+ },
+ {
+  "id": "T240",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 28,
+   "resident": true,
+   "gross_salary": 1628000,
+   "basic_da": 785000,
+   "hra_received": 392500,
+   "rent_paid": 319000,
+   "city": "Pune",
+   "sec_80c": 87500,
+   "health_self": 26500,
+   "home_loan_interest": 96000
+  },
+  "expected_old": 157250,
+  "expected_new": 162140
+ },
+ {
+  "id": "T241",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 63,
+   "resident": true,
+   "gross_salary": 1183500,
+   "basic_da": 564000,
+   "hra_received": 282000,
+   "rent_paid": 522000,
+   "city": "Delhi",
+   "sec_80c": 155000,
+   "health_self": 27500,
+   "home_loan_interest": 10500
+  },
+  "expected_old": 44930,
+  "expected_new": 68930
+ },
+ {
+  "id": "T242",
+  "group": "combined",
+  "input": {
+   "financial_year": "2024-25",
+   "age": 82,
+   "resident": true,
+   "gross_salary": 1069000,
+   "basic_da": 530000,
+   "hra_received": 265000,
+   "rent_paid": 149000,
+   "city": "Delhi",
+   "sec_80c": 184000,
+   "health_self": 10000,
+   "home_loan_interest": 228000
+  },
+  "expected_old": 13100,
+  "expected_new": 51380
+ }
+]
