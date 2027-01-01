@@ -19,15 +19,19 @@ def round_10(amount):
     return (amount / 10).quantize(Decimal("1"), ROUND_HALF_UP) * 10
 
 
-def slab_tax(income, slabs):
-    """Har slab ke andar wale hisse pe uska rate."""
-    tax = Decimal("0")
+def slab_parts(income, slabs):
+    """Har slab ka (start, rate, tax)."""
+    parts = []
     ends = [start for start, _ in slabs[1:]] + [None]
     for (start, rate), end in zip(slabs, ends):
         top = income if end is None else min(income, end)
         if top > start:
-            tax += Decimal(top - start) * rate / 100
-    return tax
+            parts.append((start, rate, Decimal(top - start) * rate / 100))
+    return parts
+
+
+def slab_tax(income, slabs):
+    return sum((tax for _, _, tax in slab_parts(income, slabs)), Decimal("0"))
 
 
 def pick_slabs(data, regime, rule):
@@ -128,7 +132,8 @@ def calculate_regime(data, regime, rule):
     slab_clause = "115BAC(1A)" if regime == "new" else "First Schedule, Part I"
     trace = [
         *[Step(rule=name, amount=amount, clause=clause) for name, amount, clause in items if amount],
-        Step(rule="slab tax", amount=tax, clause=slab_clause),
+        *[Step(rule=f"slab {rate}% above {start}", amount=part, clause=slab_clause)
+          for start, rate, part in slab_parts(income, slabs) if part],
         Step(rule="rebate", amount=rebate, clause="87A"),
         Step(rule="surcharge", amount=surcharge, clause="Finance Act, First Schedule"),
         Step(rule="cess", amount=cess, clause="Finance Act, cess"),

@@ -10,7 +10,9 @@ from pathlib import Path
 from project_a.models.tax_input import TaxInput
 from project_a.models.tax_output import TaxOutput
 
-RULE_FILE = Path(__file__).parent.parent / "sources" / "official_rules_fy2024_25.md"
+def rule_file(year):
+    name = f"official_rules_fy{year.replace('-', '_')}.md"
+    return Path(__file__).parent.parent / "sources" / name
 
 PROMPT = """You are computing Indian income tax for a salaried individual.
 Use ONLY the official rule text below. All amounts are annual rupees.
@@ -42,7 +44,7 @@ def call_gemini(prompt):
 
 
 def build_prompt(data: TaxInput):
-    rules = RULE_FILE.read_text(encoding="utf-8")
+    rules = rule_file(data.financial_year).read_text(encoding="utf-8")
     if not rules.strip():
         raise ValueError("rule text file khaali hai")
     if "PENDING:" in rules:
