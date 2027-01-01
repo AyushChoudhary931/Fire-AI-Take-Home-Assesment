@@ -1,0 +1,92 @@
+{
+    "dataset": "project_b\\data\\raw\\nyc_311_2023.parquet",
+    "total_rows": 50000,
+    "total_columns": 12,
+    "duplicate_rows": 0,
+    "columns": [
+        {
+            "column": "unique_key",
+            "dtype": "String",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 50000
+        },
+        {
+            "column": "created_date",
+            "dtype": "String",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 41044
+        },
+        {
+            "column": "closed_date",
+            "dtype": "String",
+            "null_count": 248,
+            "null_percentage": 0.5,
+            "unique_count": 37867
+        },
+        {
+            "column": "agency",
+            "dtype": "String",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 14
+        },
+        {
+            "column": "complaint_type",
+            "dtype": "String",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 155
+        },
+        {
+            "column": "descriptor",
+            "dtype": "String",
+            "null_count": 502,
+            "null_percentage": 1.0,
+            "unique_count": 590
+        },
+        {
+            "column": "status",
+            "dtype": "String",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 7
+        },
+        {
+            "column": "resolution_description",
+            "dtype": "String",
+            "null_count": 208,
+            "null_percentage": 0.42,
+            "unique_count": 394
+        },
+        {
+            "column": "incident_zip",
+            "dtype": "String",
+            "null_count": 668,
+            "null_percentage": 1.34,
+            "unique_count": 209
+        },
+        {
+            "column": "borough",
+            "dtype": "String",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 6
+        },
+        {
+            "column": "latitude",
+            "dtype": "String",
+            "null_count": 890,
+            "null_percentage": 1.78,
+            "unique_count": 28747
+        },
+        {
+            "column": "longitude",
+            "dtype": "String",
+            "null_count": 890,
+            "null_percentage": 1.78,
+            "unique_count": 28747
+        }
+    ]
+}

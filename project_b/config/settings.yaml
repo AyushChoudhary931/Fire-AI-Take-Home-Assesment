@@ -1,0 +1,34 @@
+
+project:
+  name: NYC 311 Data Quality Engine
+  version: "1.0.0"
+  seed: 42
+
+dataset:
+  name: NYC 311 Service Requests
+  year: 2023
+  endpoint: https://data.cityofnewyork.us/resource/erm2-nwe9.json
+  sample_size: 50000
+  batch_size: 10000
+
+paths:
+  raw: project_b/data/raw
+  baseline: project_b/data/baseline
+  clean_test: project_b/data/clean_test
+  corrupted: project_b/data/corrupted
+  ground_truth: project_b/data/ground_truth
+  reports: project_b/reports
+
+injection:
+  default_rate: 0.05
+  seed: 42
+
+llm:
+  provider: gemini
+  enabled: false
+  max_records_per_batch: 20
+
+evaluation:
+  measure_cost: true
+  measure_latency: true
+  measure_throughput: true

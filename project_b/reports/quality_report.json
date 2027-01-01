@@ -1,0 +1,17 @@
+{
+    "dataset": "project_b\\data\\raw\\nyc_311_2023.parquet",
+    "total_records": 50000,
+    "quality_checks": {
+        "duplicate_primary_keys": 0,
+        "invalid_created_dates": 0,
+        "invalid_closed_dates": 0,
+        "closed_before_created": 123,
+        "missing_agency": 0,
+        "invalid_latitude": 0,
+        "invalid_longitude": 0,
+        "incomplete_coordinate_pair": 0,
+        "possible_swapped_coordinates": 0,
+        "invalid_zip_format": 0,
+        "closed_status_without_closed_date": 0
+    }
+}

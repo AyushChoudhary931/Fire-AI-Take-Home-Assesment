@@ -11,3 +11,12 @@ env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+
+# Project B generated datasets
+project_b/data/**/*.csv
+project_b/data/**/*.json
+project_b/data/**/*.parquet
+
+# IDE
+.vscode/
