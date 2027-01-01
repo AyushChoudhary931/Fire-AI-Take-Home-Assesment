@@ -1,0 +1,102 @@
+{
+ "old": {
+  "taxable_income": "1150000",
+  "slab_tax": "162500",
+  "rebate": "0",
+  "surcharge": "0",
+  "cess": "6500",
+  "total_tax": "169000",
+  "trace": [
+   {
+    "rule": "Gross Salary",
+    "amount": "1200000",
+    "clause": "User Input"
+   },
+   {
+    "rule": "Standard Deduction",
+    "amount": "50000",
+    "clause": "Section 16(ia)"
+   },
+   {
+    "rule": "Taxable Income",
+    "amount": "1150000",
+    "clause": "Section 288A"
+   },
+   {
+    "rule": "Slab Tax",
+    "amount": "162500",
+    "clause": "Finance Act, First Schedule, Part III, Paragraph A"
+   },
+   {
+    "rule": "Rebate",
+    "amount": "0",
+    "clause": "Section 87A"
+   },
+   {
+    "rule": "Surcharge",
+    "amount": "0",
+    "clause": "Finance Act, First Schedule"
+   },
+   {
+    "rule": "Cess",
+    "amount": "6500",
+    "clause": "Finance Act, Section 2(11)"
+   },
+   {
+    "rule": "Total Tax",
+    "amount": "169000",
+    "clause": "Section 288B"
+   }
+  ]
+ },
+ "new": {
+  "taxable_income": "1125000",
+  "slab_tax": "75000",
+  "rebate": "0",
+  "surcharge": "0",
+  "cess": "3000",
+  "total_tax": "78000",
+  "trace": [
+   {
+    "rule": "Gross Salary",
+    "amount": "1200000",
+    "clause": "User Input"
+   },
+   {
+    "rule": "Standard Deduction",
+    "amount": "75000",
+    "clause": "Section 16(ia) proviso"
+   },
+   {
+    "rule": "Taxable Income",
+    "amount": "1125000",
+    "clause": "Section 288A"
+   },
+   {
+    "rule": "Slab Tax",
+    "amount": "75000",
+    "clause": "Section 115BAC(1A)"
+   },
+   {
+    "rule": "Rebate",
+    "amount": "0",
+    "clause": "Section 87A"
+   },
+   {
+    "rule": "Surcharge",
+    "amount": "0",
+    "clause": "Finance Act, Section 2(9)"
+   },
+   {
+    "rule": "Cess",
+    "amount": "3000",
+    "clause": "Finance Act, Section 2(12)"
+   },
+   {
+    "rule": "Total Tax",
+    "amount": "78000",
+    "clause": "Section 288B"
+   }
+  ]
+ }
+}

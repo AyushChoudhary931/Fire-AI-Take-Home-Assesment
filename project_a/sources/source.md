@@ -16,15 +16,15 @@ Use section and schedule references rather than PDF page numbers: the 2025 PDF h
 
 | Topic | Statutory reference | Source / status |
 |---|---|---|
-| Old regime slabs, surcharge, cess | First Schedule, Part I, Paragraph A | FA24 / FA25, applicable year |
+| Old regime slabs, surcharge, cess | FY 2024-25: FA24 First Schedule Part III, Paragraph A. FY 2025-26: confirm part in FA25 | Part III of FA24 checked against the PDF |
 | New regime slabs | 115BAC(1A) | FA24 section 37; FA25 section 25 |
 | Rebate | 87A | FA25 section 20 for FY 2025–26; prior version for FY 2024–25 |
 | Standard deduction | 16(ia) | Income-tax Act; check applicable version |
-| HRA | 10(13A), Rule 2A | PENDING: not verified from an official page |
+| HRA | 10(13A), Rule 2A, Fourth Schedule Part A rule 2(h) | Official text pasted by developer 2027-01-01, in official_rules_fy2024_25.md (add page URL) |
 | 80C and combined cap | 80C, 80CCE | 1,50,000 cap matched 2026-12-31 (page labelled 2018, check later amendments): https://www.incometaxindia.gov.in/w/section-80cce-21 |
 | Additional NPS | 80CCD(1B) | 50,000 matched 2026-12-31: https://www.incometaxindia.gov.in/w/individual-and-huf-benefits-allowable |
 | Health insurance | 80D | 25,000 and preventive 5,000 matched 2026-12-31: https://wm.incometaxindia.gov.in/w/section-80d-59 ; senior 50,000: https://www.incometaxindia.gov.in/w/individual-and-huf-benefits-allowable (check year) |
-| Self-occupied home loan interest | 24(b), 71(3A), 115BAC | PENDING: not verified from an official page |
+| Self-occupied home loan interest | 24(b), 71(3A), 115BAC(2) | Official text pasted by developer 2027-01-01, in official_rules_fy2024_25.md (add page URL) |
 | Rounding | 288A, 288B | Income-tax Act; check applicable version |
 
 ## 4. New regime slabs — FY 2024–25
@@ -55,7 +55,7 @@ Source: FA25 section 25, new 115BAC(1A)(iii), effective AY 2026–27.
 | Above 2,400,000 | 30% |
 
 ## 6. Old regime slabs
-Source: applicable First Schedule, Part I, Paragraph A. Same for both years. Senior slabs apply to residents only; non-residents use the below-60 row regardless of age.
+Source for FY 2024-25: FA24 First Schedule, Part III, Paragraph A. Same slabs for both years. Senior slabs apply to residents only; non-residents use the below-60 row regardless of age.
 
 | Age | 0% | 5% | 20% | 30% |
 |---|---|---|---|---|
