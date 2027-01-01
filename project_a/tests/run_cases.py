@@ -2,6 +2,7 @@
 
 import importlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -11,6 +12,10 @@ name = sys.argv[1] if len(sys.argv) > 1 else "rules"
 calculate = importlib.import_module(f"project_a.engines.{name}").calculate
 
 cases = json.loads((Path(__file__).parent.parent / "datasets" / "tax_cases.json").read_text())
+# compiled engine ek hi saal ka hota hai
+year = re.search(r"fy(\d{4})_(\d\d)", name)
+if year:
+    cases = [c for c in cases if c["input"]["financial_year"] == "-".join(year.groups())]
 failed, errors = {}, 0
 for case in cases:
     try:

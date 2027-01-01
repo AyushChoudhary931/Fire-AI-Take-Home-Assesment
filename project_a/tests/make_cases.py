@@ -11,6 +11,9 @@ from pathlib import Path
 L = 100000
 # (income is se upar, yahan tak ka tax, rate %)
 NEW = [(0, 0, 0), (3*L, 0, 5), (7*L, 20000, 10), (10*L, 50000, 15), (12*L, 80000, 20), (15*L, 140000, 30)]
+# FY 2025-26 (Finance Act, 2025 section 25)
+NEW_2025 = [(0, 0, 0), (4*L, 0, 5), (8*L, 20000, 10), (12*L, 60000, 15), (16*L, 120000, 20),
+            (20*L, 200000, 25), (24*L, 300000, 30)]
 OLD = [(0, 0, 0), (250000, 0, 5), (5*L, 12500, 20), (10*L, 112500, 30)]
 OLD_60 = [(0, 0, 0), (3*L, 0, 5), (5*L, 10000, 20), (10*L, 110000, 30)]
 OLD_80 = [(0, 0, 0), (5*L, 0, 20), (10*L, 100000, 30)]
@@ -49,7 +52,8 @@ def old_deductions(c):
 
 def tax(c, regime):
     if regime == "new":
-        table, deduction, limit = NEW, 75000, 7*L
+        later = c["financial_year"] == "2025-26"
+        table, deduction, limit = (NEW_2025, 75000, 12*L) if later else (NEW, 75000, 7*L)
         cuts = [(50*L, 10), (100*L, 15), (200*L, 25)]
     else:
         age = c["age"] if c["resident"] else 0
@@ -83,64 +87,70 @@ cases = []
 
 
 def add(group, gross, age=30, resident=True, **extra):
-    c = dict(financial_year="2024-25", age=age, resident=resident, gross_salary=gross, **extra)
+    c = dict(financial_year=YEAR, age=age, resident=resident, gross_salary=gross, **extra)
     cases.append(dict(id=f"T{len(cases)+1:03}", group=group, input=c,
                       expected_old=tax(c, "old"), expected_new=tax(c, "new")))
 
 
-for std, edges in ((75000, [3*L, 7*L, 10*L, 12*L, 15*L]), (50000, [250000, 5*L, 10*L])):
-    for edge in edges:
-        for d in (-1000, -10, 0, 10, 1000):
-            add("slab", edge + std + d)
+SETUP = {  # year: (new regime slab edges, rebate wala gross, uske aas paas ke steps)
+    "2024-25": ([3*L, 7*L, 10*L, 12*L, 15*L], 775000, (-5000, 100, 5000, 15000, 20000, 22220, 22230, 30000)),
+    "2025-26": ([4*L, 8*L, 12*L, 16*L, 20*L, 24*L], 1275000, (-5000, 100, 5000, 30000, 70580, 70600, 90000)),
+}
 
-for d in (-5000, 100, 5000, 15000, 20000, 22220, 22230, 30000):
-    add("rebate", 775000 + d)
-for d in (-5000, 100, 5000):
-    add("rebate", 550000 + d)
+for YEAR, (NEW_EDGES, REBATE_GROSS, REBATE_STEPS) in SETUP.items():
+    for std, edges in ((75000, NEW_EDGES), (50000, [250000, 5*L, 10*L])):
+        for edge in edges:
+            for d in (-1000, -10, 0, 10, 1000):
+                add("slab", edge + std + d)
 
-for cut in (50*L, 100*L, 200*L, 500*L):
-    for d in (-10, 0, 10, 1000, L, 10*L, 30*L):
-        add("surcharge", cut + 75000 + d)
-    for d in (0, 1000, L):
-        add("surcharge", cut + 50000 + d)
+    for d in REBATE_STEPS:
+        add("rebate", REBATE_GROSS + d)
+    for d in (-5000, 100, 5000):
+        add("rebate", 550000 + d)
 
-for city in ("Delhi", "Mumbai", "Pune", "Jaipur"):
-    for rent in (0, 50000, 60000, 180000, 600000):
-        add("hra", 1500000, basic_da=600000, hra_received=240000, rent_paid=rent, city=city)
-for hra in (1000, 100000, 299999, 300000, 400000):
-    add("hra", 1800000, basic_da=600000, hra_received=hra, rent_paid=480000, city="Delhi")
-    add("hra", 1800000, basic_da=600000, hra_received=hra, rent_paid=480000, city="Pune")
+    for cut in (50*L, 100*L, 200*L, 500*L):
+        for d in (-10, 0, 10, 1000, L, 10*L, 30*L):
+            add("surcharge", cut + 75000 + d)
+        for d in (0, 1000, L):
+            add("surcharge", cut + 50000 + d)
 
-for c80 in (0, 50000, 149999, 150000, 150001, 300000):
-    for nps in (0, 49999, 50000, 80000):
-        add("80c_nps", 1600000, sec_80c=c80, nps_80ccd_1b=nps)
+    for city in ("Delhi", "Mumbai", "Pune", "Jaipur"):
+        for rent in (0, 50000, 60000, 180000, 600000):
+            add("hra", 1500000, basic_da=600000, hra_received=240000, rent_paid=rent, city=city)
+    for hra in (1000, 100000, 299999, 300000, 400000):
+        add("hra", 1800000, basic_da=600000, hra_received=hra, rent_paid=480000, city="Delhi")
+        add("hra", 1800000, basic_da=600000, hra_received=hra, rent_paid=480000, city="Pune")
 
-for own in (0, 20000, 25000, 30000, 60000):
-    for parents, senior in ((0, False), (40000, False), (40000, True), (60000, True)):
-        add("80d", 1400000, health_self=own, health_parents=parents, parents_senior=senior)
-for check in (1000, 5000, 8000):
-    add("80d", 1400000, health_self=22000, preventive_self=check)
-    add("80d", 1400000, health_parents=30000, preventive_parents=check, parents_senior=True)
+    for c80 in (0, 50000, 149999, 150000, 150001, 300000):
+        for nps in (0, 49999, 50000, 80000):
+            add("80c_nps", 1600000, sec_80c=c80, nps_80ccd_1b=nps)
 
-for interest in (0, 100000, 199999, 200000, 200001, 500000):
-    for higher in (True, False):
-        add("home_loan", 1600000, home_loan_interest=interest, home_loan_2lakh=higher)
+    for own in (0, 20000, 25000, 30000, 60000):
+        for parents, senior in ((0, False), (40000, False), (40000, True), (60000, True)):
+            add("80d", 1400000, health_self=own, health_parents=parents, parents_senior=senior)
+    for check in (1000, 5000, 8000):
+        add("80d", 1400000, health_self=22000, preventive_self=check)
+        add("80d", 1400000, health_parents=30000, preventive_parents=check, parents_senior=True)
 
-for age in (59, 60, 79, 80):
-    for resident in (True, False):
-        for gross in (350000, 550000, 900000):
-            add("age_residency", gross, age=age, resident=resident)
+    for interest in (0, 100000, 199999, 200000, 200001, 500000):
+        for higher in (True, False):
+            add("home_loan", 1600000, home_loan_interest=interest, home_loan_2lakh=higher)
 
-for d in (4, 5, 6, 14, 15, 16, 24, 25, 33, 35):
-    add("rounding", 1200000 + d)
+    for age in (59, 60, 79, 80):
+        for resident in (True, False):
+            for gross in (350000, 550000, 900000):
+                add("age_residency", gross, age=age, resident=resident)
 
-rng = random.Random(1)
-for _ in range(25):
-    basic = rng.randrange(3*L, 12*L, 1000)
-    add("combined", basic * 2 + rng.randrange(0, 5*L, 500), age=rng.choice([28, 45, 63, 82]),
-        basic_da=basic, hra_received=basic // 2, rent_paid=rng.randrange(0, basic, 1000),
-        city=rng.choice(["Delhi", "Pune"]), sec_80c=rng.randrange(0, 2*L, 500),
-        health_self=rng.randrange(0, 40000, 500), home_loan_interest=rng.randrange(0, 3*L, 500))
+    for d in (4, 5, 6, 14, 15, 16, 24, 25, 33, 35):
+        add("rounding", 1200000 + d)
+
+    rng = random.Random(1)
+    for _ in range(25):
+        basic = rng.randrange(3*L, 12*L, 1000)
+        add("combined", basic * 2 + rng.randrange(0, 5*L, 500), age=rng.choice([28, 45, 63, 82]),
+            basic_da=basic, hra_received=basic // 2, rent_paid=rng.randrange(0, basic, 1000),
+            city=rng.choice(["Delhi", "Pune"]), sec_80c=rng.randrange(0, 2*L, 500),
+            health_self=rng.randrange(0, 40000, 500), home_loan_interest=rng.randrange(0, 3*L, 500))
 
 out = Path(__file__).parent.parent / "datasets" / "tax_cases.json"
 out.write_text(json.dumps(cases, indent=1))

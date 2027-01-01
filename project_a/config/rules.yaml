@@ -1,4 +1,4 @@
-# All amount in rupee . 
+# Saari amounts annual rupees mein. Slabs: [is amount se upar, rate %]
 "2024-25":
   standard_deduction: {old: 50000, new: 75000}       # 16(ia)
 
@@ -11,6 +11,37 @@
   rebate:                                            # 87A, sirf resident
     old: {income_limit: 500000, max: 12500, marginal_relief: false}
     new: {income_limit: 700000, max: 25000, marginal_relief: true}
+
+  surcharge:                                         # First Schedule, [income se upar, rate %]
+    old: [[5000000, 10], [10000000, 15], [20000000, 25], [50000000, 37]]
+    new: [[5000000, 10], [10000000, 15], [20000000, 25]]
+
+  cess: 4
+  round_to: 10                                       # 288A, 288B
+
+  # Neeche wale sirf old regime mein
+  limit_80c: 150000
+  limit_80ccd_1b: 50000
+  health: {normal: 25000, senior: 50000, preventive_total: 5000}   # 80D
+  home_loan: {higher: 200000, lower: 30000}                        # 24(b)
+  hra:                                                             # 10(13A), Rule 2A
+    metro_cities: [delhi, new delhi, mumbai, kolkata, chennai]
+    metro_percent: 50
+    other_percent: 40
+    rent_minus_percent: 10
+
+"2025-26":   # Finance Act, 2025: sirf new regime ke slabs aur rebate badle
+  standard_deduction: {old: 50000, new: 75000}       # 16(ia)
+
+  slabs:
+    new:          [[0, 0], [400000, 5], [800000, 10], [1200000, 15], [1600000, 20], [2000000, 25], [2400000, 30]]  # 115BAC(1A)
+    old_below_60: [[0, 0], [250000, 5], [500000, 20], [1000000, 30]]
+    old_60_to_79: [[0, 0], [300000, 5], [500000, 20], [1000000, 30]]
+    old_80_plus:  [[0, 0], [500000, 20], [1000000, 30]]
+
+  rebate:                                            # 87A, sirf resident
+    old: {income_limit: 500000, max: 12500, marginal_relief: false}
+    new: {income_limit: 1200000, max: 60000, marginal_relief: true}
 
   surcharge:                                         # First Schedule, [income se upar, rate %]
     old: [[5000000, 10], [10000000, 15], [20000000, 25], [50000000, 37]]
