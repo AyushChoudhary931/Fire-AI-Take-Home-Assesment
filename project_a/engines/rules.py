@@ -129,7 +129,7 @@ def calculate_regime(data, regime, rule):
     cess = before_cess * rule["cess"] / 100
     total = round_10(before_cess + cess)
 
-    slab_clause = "115BAC(1A)" if regime == "new" else "First Schedule, Part I"
+    slab_clause = "115BAC(1A)" if regime == "new" else "Finance Act, First Schedule"
     trace = [
         *[Step(rule=name, amount=amount, clause=clause) for name, amount, clause in items if amount],
         *[Step(rule=f"slab {rate}% above {start}", amount=part, clause=slab_clause)
