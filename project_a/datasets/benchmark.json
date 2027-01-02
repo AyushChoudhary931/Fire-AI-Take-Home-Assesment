@@ -5,8 +5,8 @@
   "cases": 488,
   "accuracy": "488/488",
   "same_output_10_runs": "488/488",
-  "mean_ms": 0.093,
-  "p95_ms": 0.183,
+  "mean_ms": 0.088,
+  "p95_ms": 0.114,
   "per_slab_working": "488/488",
   "steps_with_section": "8171/8171",
   "api_cost_per_1000": 0
@@ -15,8 +15,8 @@
   "cases": 488,
   "accuracy": "488/488",
   "same_output_10_runs": "488/488",
-  "mean_ms": 0.08,
-  "p95_ms": 0.118,
+  "mean_ms": 0.078,
+  "p95_ms": 0.12,
   "per_slab_working": "272/488",
   "steps_with_section": "4476/6886",
   "api_cost_per_1000": 0
